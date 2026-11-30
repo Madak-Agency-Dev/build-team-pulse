@@ -772,5 +772,23 @@
   "why": "When Adam asked on 11/24 whether anything could be done about Singapore visits, David answered at 6:52 pm ET that it's bot traffic from data-center hubs (Singapore, Ashburn, San Jose, Dallas), that the real visitors are Seattle, Camano and Mount Vernon, and that geo-blocking would need Cloudflare and could hurt SEO. Blair backed the call on 11/25 and Adam closed it.",
   "say": "Your Singapore answer for Meyer was exactly right: you explained why it's bots, why blocking would hurt SEO, and what to tell the client, all in one comment. That's the kind of judgment that lets the strategists trust your recommendations.",
   "where": "Team chat"
+ },
+ {
+  "id": "2026-11-30-david-1",
+  "date": "2026-11-30",
+  "person": "David",
+  "headline": "Wrote a Madison SEO report the client can actually read",
+  "why": "His November Madison Design Build report (11/24) was 7 plain-language slides: Madison now shows up in AI answers for Kirkland design-build firms, ranks #2 for \"madison design group\" (was #13), and got its first tracked Google lead. He was upfront that Google visits dipped (39 vs. 55) and named the one fix that matters, reviews (7 vs. competitors' 54 to 104), offering to write Brian's ask. Peyton closed it 11/28: \"This is great.\"",
+  "say": "Your Madison report was the kind Peyton can hand straight to a client. You led with real wins, owned the dip, and boiled it down to one clear ask on reviews. That's how we earn trust month after month.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-11-30-david-2",
+  "date": "2026-11-30",
+  "person": "David",
+  "headline": "Connected Madison's contact form to Mailchimp with no monthly fee",
+  "why": "Peyton asked 11/17 for it before Thanksgiving. He suggested an opt-in checkbox instead of adding everyone, then on 11/24 shipped it on Madak's Vercel account with the client's Mailchimp key: opted-in contacts land tagged Website Contact Form, no Zapier or Make, tested. Peyton closed it 11/28: \"Legend!\"",
+  "say": "The Madison Mailchimp hookup was a nice one. Cutting Zapier out and adding the opt-in so we don't spam everyone is the kind of judgment I want on every build, and you had it done before the holiday like Peyton asked.",
+  "where": "Team chat"
  }
 ]
