@@ -2008,5 +2008,125 @@
   "status": "waiting",
   "evidence": "No Peyton updates or T1 Asana activity since 11/19",
   "checked_on": "2026-11-20"
+ },
+ {
+  "id": "2026-11-30-blair-1",
+  "standup_date": "2026-11-30",
+  "person": "Blair",
+  "commitment": "Add content to the Olson Foundation site before tomorrow's meeting",
+  "project": "Olson Foundation",
+  "status": "handoff",
+  "evidence": "CTA row preview sent to Adam for review 2:11 pm; logged from Gemini notes (as of 7:15 pm)",
+  "checked_on": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-blair-2",
+  "standup_date": "2026-11-30",
+  "person": "Blair",
+  "commitment": "Make the new landing page live (assumed 2027 RWC page)",
+  "project": "Moonshot 2031",
+  "status": "progress",
+  "evidence": "Adam approved RWC page with edits; Blair asked hosting question, not live yet (as of 7:15 pm)",
+  "checked_on": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-blair-3",
+  "standup_date": "2026-11-30",
+  "person": "Blair",
+  "commitment": "Update pricing on the alumni advancement page",
+  "project": "madak.com",
+  "status": "handoff",
+  "evidence": "CRAA page preview sent to Adam 3:18 pm; Adam replied 'go live' 6:25 pm (as of 7:15 pm)",
+  "checked_on": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-blair-4",
+  "standup_date": "2026-11-30",
+  "person": "Blair",
+  "commitment": "Apply Adam's requested changes to his site",
+  "project": "adamlejeunekopp.com",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-blair-5",
+  "standup_date": "2026-11-30",
+  "person": "Blair",
+  "commitment": "Work with Jose on the ECA CRM for client delivery next week",
+  "project": "ECA",
+  "status": "progress",
+  "evidence": "Jose joined Vercel team, first deploy failed; CRM task due moved to 12/1 (as of 7:15 pm)",
+  "checked_on": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-blair-6",
+  "standup_date": "2026-11-30",
+  "person": "Blair",
+  "commitment": "Confirm Madak growth strategy details with Adam",
+  "project": "Madak",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-david-1",
+  "standup_date": "2026-11-30",
+  "person": "David",
+  "commitment": "Push the Sports Commission site live",
+  "project": "Seattle Sports Commission",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-david-2",
+  "standup_date": "2026-11-30",
+  "person": "David",
+  "commitment": "Answer security questions for the Meyer Art Center site",
+  "project": "Meyer Art Center",
+  "status": "handoff",
+  "evidence": "Security review attached, sent to Adam for Sara 1:46 pm (as of 7:15 pm)",
+  "checked_on": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-david-3",
+  "standup_date": "2026-11-30",
+  "person": "David",
+  "commitment": "Redesign the Florida top navigation",
+  "project": "Gators Rugby Alumni",
+  "status": "progress",
+  "evidence": "New Top Navigation task edited 6:55 pm, still open, no comments (as of 7:15 pm)",
+  "checked_on": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-david-4",
+  "standup_date": "2026-11-30",
+  "person": "David",
+  "commitment": "Compile the SEO/AEO report for Meyer",
+  "project": "Meyer Art Center",
+  "status": "handoff",
+  "evidence": "Reviewed SEO/AEO report, scoring notes, reassigned to Adam 6:55 pm (as of 7:15 pm)",
+  "checked_on": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-david-5",
+  "standup_date": "2026-11-30",
+  "person": "David",
+  "commitment": "Meet with Adam about the US Rugby Foundation refresh",
+  "project": "US Rugby Foundation",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-11-30"
+ },
+ {
+  "id": "2026-11-30-david-6",
+  "standup_date": "2026-11-30",
+  "person": "David",
+  "commitment": "Set up Claw Duet to automate routine update requests",
+  "project": "Madak",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-11-30"
  }
 ]
