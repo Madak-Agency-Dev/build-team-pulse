@@ -2016,8 +2016,8 @@
   "commitment": "Add content to the Olson Foundation site before tomorrow's meeting",
   "project": "Olson Foundation",
   "status": "handoff",
-  "evidence": "CTA row preview sent to Adam for review 2:11 pm; logged from Gemini notes (as of 7:15 pm)",
-  "checked_on": "2026-11-30"
+  "evidence": "CTA row preview with Adam since 11/30 3:11 pm; no reply yet",
+  "checked_on": "2026-12-01"
  },
  {
   "id": "2026-11-30-blair-2",
@@ -2026,8 +2026,8 @@
   "commitment": "Make the new landing page live (assumed 2027 RWC page)",
   "project": "Moonshot 2031",
   "status": "progress",
-  "evidence": "Adam approved RWC page with edits; Blair asked hosting question, not live yet (as of 7:15 pm)",
-  "checked_on": "2026-11-30"
+  "evidence": "Adam approved with edits 11/30, back to Blair; not confirmed live",
+  "checked_on": "2026-12-01"
  },
  {
   "id": "2026-11-30-blair-3",
@@ -2035,9 +2035,9 @@
   "person": "Blair",
   "commitment": "Update pricing on the alumni advancement page",
   "project": "madak.com",
-  "status": "handoff",
-  "evidence": "CRAA page preview sent to Adam 3:18 pm; Adam replied 'go live' 6:25 pm (as of 7:15 pm)",
-  "checked_on": "2026-11-30"
+  "status": "progress",
+  "evidence": "Adam said 'go live' 11/30 6:25 pm; go-live not confirmed in Asana",
+  "checked_on": "2026-12-01"
  },
  {
   "id": "2026-11-30-blair-4",
@@ -2045,9 +2045,9 @@
   "person": "Blair",
   "commitment": "Apply Adam's requested changes to his site",
   "project": "adamlejeunekopp.com",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-11-30"
+  "status": "progress",
+  "evidence": "12/1 call: Blair told Adam site launches within hours; no Asana notes",
+  "checked_on": "2026-12-01"
  },
  {
   "id": "2026-11-30-blair-5",
@@ -2056,8 +2056,8 @@
   "commitment": "Work with Jose on the ECA CRM for client delivery next week",
   "project": "ECA",
   "status": "progress",
-  "evidence": "Jose joined Vercel team, first deploy failed; CRM task due moved to 12/1 (as of 7:15 pm)",
-  "checked_on": "2026-11-30"
+  "evidence": "CRM sneak peek shown to ECA 12/1; full walkthrough set for 12/8",
+  "checked_on": "2026-12-01"
  },
  {
   "id": "2026-11-30-blair-6",
@@ -2065,9 +2065,9 @@
   "person": "Blair",
   "commitment": "Confirm Madak growth strategy details with Adam",
   "project": "Madak",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-11-30"
+  "status": "done",
+  "evidence": "Talked go-to-market with Adam 12/1: AI readiness focus, VSLs, landing pages",
+  "checked_on": "2026-12-01"
  },
  {
   "id": "2026-11-30-david-1",
@@ -2075,9 +2075,9 @@
   "person": "David",
   "commitment": "Push the Sports Commission site live",
   "project": "Seattle Sports Commission",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-11-30"
+  "status": "done",
+  "evidence": "Sports Star 2027 page pushed live 11/30 12:19 pm, sent to Elli",
+  "checked_on": "2026-12-01"
  },
  {
   "id": "2026-11-30-david-2",
@@ -2086,8 +2086,8 @@
   "commitment": "Answer security questions for the Meyer Art Center site",
   "project": "Meyer Art Center",
   "status": "handoff",
-  "evidence": "Security review attached, sent to Adam for Sara 1:46 pm (as of 7:15 pm)",
-  "checked_on": "2026-11-30"
+  "evidence": "Security review with Adam for Sara since 11/30 1:46 pm; no reply",
+  "checked_on": "2026-12-01"
  },
  {
   "id": "2026-11-30-david-3",
@@ -2095,9 +2095,9 @@
   "person": "David",
   "commitment": "Redesign the Florida top navigation",
   "project": "Gators Rugby Alumni",
-  "status": "progress",
-  "evidence": "New Top Navigation task edited 6:55 pm, still open, no comments (as of 7:15 pm)",
-  "checked_on": "2026-11-30"
+  "status": "handoff",
+  "evidence": "Nav updated from V2, reassigned to Adam 12/1 12:42 pm",
+  "checked_on": "2026-12-01"
  },
  {
   "id": "2026-11-30-david-4",
@@ -2106,8 +2106,8 @@
   "commitment": "Compile the SEO/AEO report for Meyer",
   "project": "Meyer Art Center",
   "status": "handoff",
-  "evidence": "Reviewed SEO/AEO report, scoring notes, reassigned to Adam 6:55 pm (as of 7:15 pm)",
-  "checked_on": "2026-11-30"
+  "evidence": "Report review and scoring notes with Adam since 11/30 6:55 pm",
+  "checked_on": "2026-12-01"
  },
  {
   "id": "2026-11-30-david-5",
@@ -2115,9 +2115,9 @@
   "person": "David",
   "commitment": "Meet with Adam about the US Rugby Foundation refresh",
   "project": "US Rugby Foundation",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-11-30"
+  "status": "progress",
+  "evidence": "USRF refresh tasks added 11/30; no record of the Adam meeting found",
+  "checked_on": "2026-12-01"
  },
  {
   "id": "2026-11-30-david-6",
@@ -2125,8 +2125,8 @@
   "person": "David",
   "commitment": "Set up Claw Duet to automate routine update requests",
   "project": "Madak",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-11-30"
+  "status": "missed",
+  "evidence": "No Claw Duet Asana activity since 11/30; no 12/1 standup to confirm",
+  "checked_on": "2026-12-01"
  }
 ]
