@@ -790,5 +790,23 @@
   "why": "Peyton asked 11/17 for it before Thanksgiving. He suggested an opt-in checkbox instead of adding everyone, then on 11/24 shipped it on Madak's Vercel account with the client's Mailchimp key: opted-in contacts land tagged Website Contact Form, no Zapier or Make, tested. Peyton closed it 11/28: \"Legend!\"",
   "say": "The Madison Mailchimp hookup was a nice one. Cutting Zapier out and adding the opt-in so we don't spam everyone is the kind of judgment I want on every build, and you had it done before the holiday like Peyton asked.",
   "where": "Team chat"
+ },
+ {
+  "id": "2026-12-01-david-1",
+  "date": "2026-12-01",
+  "person": "David",
+  "headline": "Pushed back on an unexplained SEO score",
+  "why": "Reviewing the Meyer SEO/AEO report on 11/30, he spot-checked four findings (the _OLD pages, Bellevue headings on the Tacoma page, the 302, the missing llms.txt) and confirmed them, then flagged that the 49 score has no written rubric and can't be reproduced next quarter. He proposed a simple point-deduction formula plus real SE Ranking or Search Console data so reports show results, not just site health.",
+  "say": "Your note on the Meyer report was the right call. Checking the findings first and then pointing out we couldn't defend the 49 is exactly the kind of review that keeps our reports credible, so let's build that scoring rubric together.",
+  "where": "1:1"
+ },
+ {
+  "id": "2026-12-01-david-2",
+  "date": "2026-12-01",
+  "person": "David",
+  "headline": "Ruled out the Meyer site behind 'unsafe' warnings",
+  "why": "On 11/30 he delivered a client-ready security review for Sara: Google Safe Browsing and VirusTotal both clear, HTTPS working on every version of the address, nothing suspicious in the code. He traced the likely cause to visitors' antivirus, browser add-ons or the separate Kindful checkout, and listed exactly what to ask the next person who sees the warning.",
+  "say": "The Meyer security review was really well done. You answered a scary-sounding client question with evidence, kept it calm and plain, and gave Adam a clear next step instead of a guess.",
+  "where": "Direct message"
  }
 ]
