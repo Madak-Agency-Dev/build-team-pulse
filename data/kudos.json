@@ -808,5 +808,32 @@
   "why": "On 11/30 he delivered a client-ready security review for Sara: Google Safe Browsing and VirusTotal both clear, HTTPS working on every version of the address, nothing suspicious in the code. He traced the likely cause to visitors' antivirus, browser add-ons or the separate Kindful checkout, and listed exactly what to ask the next person who sees the warning.",
   "say": "The Meyer security review was really well done. You answered a scary-sounding client question with evidence, kept it calm and plain, and gave Adam a clear next step instead of a guess.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-02-david-1",
+  "date": "2026-12-02",
+  "person": "David",
+  "headline": "Made CAC's Our Process page match and stay editable",
+  "why": "Peyton asked at 5:11 pm on 12/1 for the new CAC Our Process page to match the rest of the site. By 8:20 pm he had moved its headings, text and backgrounds onto the shared styles, matched the closing call-to-action to About, rebuilt the FAQ on the site's FAQ component pulling from the CMS (tagged \"Our Process\"), and published. Peyton closed it 12/2: \"Amazing, thank you!\"",
+  "say": "Nice work on the CAC Our Process page. Putting the FAQ on the CMS instead of hard-coding it means Peyton can edit it herself later, and that's the kind of cleanup that keeps a site from drifting.",
+  "where": "Team chat"
+ },
+ {
+  "id": "2026-12-02-david-2",
+  "date": "2026-12-02",
+  "person": "David",
+  "headline": "Posted the USRF 990 seven minutes after Adam asked",
+  "why": "Adam assigned the 2025 990 for the US Rugby Foundation financials section at 12:44 pm on 12/1 with a deadline. David had it added to usrugbyfoundation.org/about#financials and handed back by 12:51 pm, and Adam closed it within the hour.",
+  "say": "Saw you turned the USRF 990 around in about seven minutes yesterday. Small task, but that kind of reliability is why Adam keeps trusting us with deadline stuff.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-02-jamie-1",
+  "date": "2026-12-02",
+  "person": "Jamie",
+  "headline": "Offered Peyton evening help on the youth rugby deck",
+  "why": "After Peyton noted on 11/30 that Gio's feedback was in and the USA Youth & High School development deck was due back to him the next day, Jamie offered at 7:12 pm that night: \"Do you need work done on the deck from my end? I can work on it tonight/now.\" Peyton handled the edits and thanked her, then brought her in 12/1 to sweep the slides' formatting.",
+  "say": "I noticed you jumped in on Peyton's youth rugby deck Monday night before anyone asked. Reading where a teammate is stretched and offering a hand is exactly the kind of thing that makes this team work.",
+  "where": "Direct message"
  }
 ]
