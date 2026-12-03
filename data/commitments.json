@@ -2136,8 +2136,8 @@
   "commitment": "Get the ECA CRM dialed in with Jose before he is out 12/4",
   "project": "ECA",
   "status": "progress",
-  "evidence": "ECA CRM session with Jose booked Thu 12:15; Jose accepted invite (as of 7:15 pm)",
-  "checked_on": "2026-12-02"
+  "evidence": "ECA CRM session with Jose 12/3 12:15; Blair buttoning up for 12/8 look",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-02-blair-2",
@@ -2146,8 +2146,8 @@
   "commitment": "Tighten up the Innovation DuPage \"New Ask\" task",
   "project": "Innovation DuPage",
   "status": "done",
-  "evidence": "New Ask built, follow-up emailed to Anushka; Elli closed task (as of 7:15 pm)",
-  "checked_on": "2026-12-02"
+  "evidence": "New Ask built, follow-up emailed to Anushka; Elli closed task 12/2",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-02-blair-3",
@@ -2156,8 +2156,8 @@
   "commitment": "Knock out the Moonshot task (assumed 2027 RWC page)",
   "project": "Moonshot 2031",
   "status": "done",
-  "evidence": "2027 RWC page live, home page updated; Adam closed task (as of 7:15 pm)",
-  "checked_on": "2026-12-02"
+  "evidence": "2027 RWC page live; Adam closed task 12/2 6:17 pm",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-02-blair-4",
@@ -2165,9 +2165,9 @@
   "person": "Blair",
   "commitment": "Remove the password from the Asana client dashboard; keep it in 1Password",
   "project": "Madak",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-02"
+  "status": "done",
+  "evidence": "Blair says all 12/2 items done; 1Password invites 12/2; no Asana note",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-02-david-1",
@@ -2175,9 +2175,9 @@
   "person": "David",
   "commitment": "Connect two Instagram accounts to the Gators site by 12/3",
   "project": "Florida Gators Rugby Alumni",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-02"
+  "status": "waiting",
+  "evidence": "Behold set up 12/2; students haven't replied for 2FA, Adam pinged client 12/3",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-02-david-2",
@@ -2185,9 +2185,9 @@
   "person": "David",
   "commitment": "Finish the remaining ECA site items",
   "project": "ECA",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-02"
+  "status": "waiting",
+  "evidence": "Blocked: ECA domain not found, Peyton tracking it down; no ECA progress",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-02-david-3",
@@ -2195,8 +2195,78 @@
   "person": "David",
   "commitment": "Ask Peyton to reach out to ECA about GoDaddy domain access",
   "project": "ECA",
+  "status": "done",
+  "evidence": "Peyton is tracking down the ECA domain, per David 12/3",
+  "checked_on": "2026-12-03"
+ },
+ {
+  "id": "2026-12-03-blair-1",
+  "standup_date": "2026-12-03",
+  "person": "Blair",
+  "commitment": "Finish the Florida individual brand pages",
+  "project": "Gators Rugby Alumni",
   "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-02"
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-03-blair-2",
+  "standup_date": "2026-12-03",
+  "person": "Blair",
+  "commitment": "Get the ECA CRM buttoned up for a first look next week",
+  "project": "ECA",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-03-blair-3",
+  "standup_date": "2026-12-03",
+  "person": "Blair",
+  "commitment": "Work on madak.com updates",
+  "project": "madak.com",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-03-jamie-1",
+  "standup_date": "2026-12-03",
+  "person": "Jamie",
+  "commitment": "Send Madison Design Build print items to Peyton",
+  "project": "Madison Design Build",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-03-jamie-2",
+  "standup_date": "2026-12-03",
+  "person": "Jamie",
+  "commitment": "Update USA Youth and High School T1 documents, return to Peyton",
+  "project": "USA Youth & High School T1",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-03-jamie-3",
+  "standup_date": "2026-12-03",
+  "person": "Jamie",
+  "commitment": "Work with Elli on the ~40-page deck for Safe Traces' new brand",
+  "project": "Safe Traces",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-03-david-1",
+  "standup_date": "2026-12-03",
+  "person": "David",
+  "commitment": "Finish the Gators Instagram embeds; follow up with students for access",
+  "project": "Gators Rugby Alumni",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
  }
 ]
