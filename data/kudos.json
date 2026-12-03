@@ -835,5 +835,32 @@
   "why": "After Peyton noted on 11/30 that Gio's feedback was in and the USA Youth & High School development deck was due back to him the next day, Jamie offered at 7:12 pm that night: \"Do you need work done on the deck from my end? I can work on it tonight/now.\" Peyton handled the edits and thanked her, then brought her in 12/1 to sweep the slides' formatting.",
   "say": "I noticed you jumped in on Peyton's youth rugby deck Monday night before anyone asked. Reading where a teammate is stretched and offering a hand is exactly the kind of thing that makes this team work.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-03-david-1",
+  "date": "2026-12-03",
+  "person": "David",
+  "headline": "Took the blame so a client's staffer didn't have to",
+  "why": "Elli flagged a stray section on the Ride the Tide home page at 1:41 pm on 12/2 and guessed Julia had added it by accident. By 3:01 pm David had explained it was his leftover demo from her tutorial, published along with her changes, removed it, republished, and committed to building demos on hidden pages from now on. Elli closed it that evening.",
+  "say": "I saw your note on the Ride the Tide home page. Saying \"this one's on me, not Julia\" and fixing it within the hour is exactly how I want us to handle mistakes, and the hidden-page rule means it won't happen again.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-03-david-2",
+  "date": "2026-12-03",
+  "person": "David",
+  "headline": "Made the Gators nav work on phones with one clean call",
+  "why": "Adam said at 11:13 pm on 12/1 that the new gatorsrugby.com nav was great on desktop but needed work on mobile. By 12:48 pm on 12/2 David had hidden the two repeat CTAs and images below desktop, so the phone menu is just the links, and explained why. Adam closed it at 5:26 pm.",
+  "say": "Good call on the Gators mobile nav. Cutting the CTAs that just repeated the main links, instead of squeezing them in, is real design judgment, and Adam signed off the same day.",
+  "where": "Team chat"
+ },
+ {
+  "id": "2026-12-03-david-3",
+  "date": "2026-12-03",
+  "person": "David",
+  "headline": "Asked the right questions before moving Strive into USRF",
+  "why": "When Adam couldn't see the new USRF nav pages at 5:27 pm on 12/2, David had the links fixed and on staging by 7:23 pm, pulled Match Day Tents and YRI from the nav, owned missing the Fellowship page, and asked whether the Strive stats were current, whether the blogs should move, and whether to list pilot cities. Adam answered all three on 12/3, and the pilot cities turned out not to be ready to show.",
+  "say": "Your questions on the USRF Fellowship move were spot on. Checking the stats and the pilot cities before carrying them over kept something unready off a live site.",
+  "where": "1:1"
  }
 ]
