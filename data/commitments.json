@@ -2135,9 +2135,9 @@
   "person": "Blair",
   "commitment": "Get the ECA CRM dialed in with Jose before he is out 12/4",
   "project": "ECA",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "progress",
+  "evidence": "ECA CRM session with Jose booked Thu 12:15; Jose accepted invite (as of 7:15 pm)",
+  "checked_on": "2026-12-02"
  },
  {
   "id": "2026-12-02-blair-2",
@@ -2145,9 +2145,9 @@
   "person": "Blair",
   "commitment": "Tighten up the Innovation DuPage \"New Ask\" task",
   "project": "Innovation DuPage",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "done",
+  "evidence": "New Ask built, follow-up emailed to Anushka; Elli closed task (as of 7:15 pm)",
+  "checked_on": "2026-12-02"
  },
  {
   "id": "2026-12-02-blair-3",
@@ -2155,9 +2155,9 @@
   "person": "Blair",
   "commitment": "Knock out the Moonshot task (assumed 2027 RWC page)",
   "project": "Moonshot 2031",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "done",
+  "evidence": "2027 RWC page live, home page updated; Adam closed task (as of 7:15 pm)",
+  "checked_on": "2026-12-02"
  },
  {
   "id": "2026-12-02-blair-4",
@@ -2166,8 +2166,8 @@
   "commitment": "Remove the password from the Asana client dashboard; keep it in 1Password",
   "project": "Madak",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-02"
  },
  {
   "id": "2026-12-02-david-1",
@@ -2176,8 +2176,8 @@
   "commitment": "Connect two Instagram accounts to the Gators site by 12/3",
   "project": "Florida Gators Rugby Alumni",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-02"
  },
  {
   "id": "2026-12-02-david-2",
@@ -2186,8 +2186,8 @@
   "commitment": "Finish the remaining ECA site items",
   "project": "ECA",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-02"
  },
  {
   "id": "2026-12-02-david-3",
@@ -2196,7 +2196,7 @@
   "commitment": "Ask Peyton to reach out to ECA about GoDaddy domain access",
   "project": "ECA",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-02"
  }
 ]
