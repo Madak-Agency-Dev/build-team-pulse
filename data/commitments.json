@@ -2206,8 +2206,8 @@
   "commitment": "Finish the Florida individual brand pages",
   "project": "Gators Rugby Alumni",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-03-blair-2",
@@ -2215,9 +2215,9 @@
   "person": "Blair",
   "commitment": "Get the ECA CRM buttoned up for a first look next week",
   "project": "ECA",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "progress",
+  "evidence": "CRM in good shape; Blair set Monday run-through with Peyton, Jose before Tuesday walkthrough (as of 7:15 pm)",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-03-blair-3",
@@ -2226,8 +2226,8 @@
   "commitment": "Work on madak.com updates",
   "project": "madak.com",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-03-jamie-1",
@@ -2235,9 +2235,9 @@
   "person": "Jamie",
   "commitment": "Send Madison Design Build print items to Peyton",
   "project": "Madison Design Build",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "handoff",
+  "evidence": "Print-ready cards handed to Peyton 11 am; Peyton sent to client, closed 5:22 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-03-jamie-2",
@@ -2246,8 +2246,8 @@
   "commitment": "Update USA Youth and High School T1 documents, return to Peyton",
   "project": "USA Youth & High School T1",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-03-jamie-3",
@@ -2255,9 +2255,9 @@
   "person": "Jamie",
   "commitment": "Work with Elli on the ~40-page deck for Safe Traces' new brand",
   "project": "Safe Traces",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "progress",
+  "evidence": "Elli assigned Jamie SafeTraces logo task with direction; idea review mid next week (as of 7:15 pm)",
+  "checked_on": "2026-12-03"
  },
  {
   "id": "2026-12-03-david-1",
@@ -2265,8 +2265,8 @@
   "person": "David",
   "commitment": "Finish the Gators Instagram embeds; follow up with students for access",
   "project": "Gators Rugby Alumni",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "waiting",
+  "evidence": "Women's account ready via Zoe; still waiting on Pierce, David followed up (as of 7:15 pm)",
+  "checked_on": "2026-12-03"
  }
 ]
