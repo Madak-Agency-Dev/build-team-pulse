@@ -313,5 +313,68 @@
   "detail": "On 11/25 Adam pointed out that Jamie has only two tasks and asked about a short-term print plan. He also wants you mostly on Ask Helix if it sells, with \"somebody else working on websites.\" You said David could take print in Figma, but you hadn't talked to him yet. Both changes affect David's job and Jamie's, and they should hear about them from you before any Asana reassignments show up.",
   "try": "Before Monday's meeting, spend 20 minutes with David. Ask which print or design work and which code builds he'd want to own, and let him pick; don't assign it. Hold the conversation with Jamie until she's back from travel, on 12/3 or later.",
   "source": "Daniel Pink, Drive: autonomy over what you work on fuels motivation"
+ },
+ {
+  "id": "2026-11-30-1",
+  "week_of": "2026-11-30",
+  "category": "Leadership",
+  "title": "Do Jamie's Gators brand pages first thing Monday",
+  "detail": "Jamie created the Brand/Logo Landing Pages task on 11/11 and it has sat with you since. This week it rolled forward every night (12/1 to 12/4, about 11:05 pm ET). At the 12/3 standup you said you were \"just kind of putting that off\" and would finish it that day, but by evening there was no Asana activity and it rolled again. Jamie designed these pages while learning web design, and three weeks of waiting tells her they don't rank.",
+  "try": "Block 9:00 to 10:30 on Monday for the Gators brand pages, before email or Slack, and post the staging link on the task for Jamie before standup. If they aren't done by then, say so at standup and give Jamie a real date.",
+  "source": "Brian Tracy, Eat That Frog!: do the most important task you've been putting off first thing in the day, before anything else."
+ },
+ {
+  "id": "2026-11-30-2",
+  "week_of": "2026-11-30",
+  "category": "Process",
+  "title": "Collect domain and account access at kickoff",
+  "detail": "Access blocked three launches this week. David couldn't touch ECA on 12/2 because the domain sits in a GoDaddy account outside the delegate access you have through Vince, and Peyton is still tracking it down. Adam assigned you Ryan Sports Ventures' \"Website Access / Domain\" at 2:35 pm on 12/2, due the same day. The Gators Instagram embeds Adam wanted by his 12/3 client meeting are still waiting on two students to answer 2FA texts. Every time, the build was ready and the access wasn't.",
+  "try": "Add an \"Access\" subtask to the website project template, owned by the strategist and due at design approval: registrar delegate access for Madak (GoDaddy's Delegate Access covers domains), DNS host, social accounts with a named 2FA contact, and Search Console. Start Monday with ECA: ask Peyton to get Vince to grant GoDaddy delegate access rather than send a password.",
+  "source": ""
+ },
+ {
+  "id": "2026-11-30-3",
+  "week_of": "2026-11-30",
+  "category": "Process",
+  "title": "Use Asana approvals for sign-offs instead of reassigning",
+  "detail": "The USRF Nav, Footer, Strive Rugby task changed hands four times between David and Adam in three days (6:07 pm 12/1, 5:27 pm 12/2, 4:41 pm 12/3, 10:47 pm 12/3), and the Gators nav went to Adam for sign-off on 12/1. Each bounce takes the work off David's list, then hands it back past its due date, so he shows overdue on work that was waiting on someone else. Elli mentioned on 11/30 that the upgraded Asana now has approvals.",
+  "try": "Next time David needs Adam's sign-off, have him add an approval subtask assigned to Adam with the staging link, and keep the parent task with David. Adam then picks Approve or Request changes. Ask Elli to build that pattern into her Asana reorganization.",
+  "source": ""
+ },
+ {
+  "id": "2026-11-30-4",
+  "week_of": "2026-11-30",
+  "category": "Tools",
+  "title": "Switch off Webflow publishing for everyone but you and David",
+  "detail": "On 12/1 Adam copied David's Meyer Art Center section onto the homepage and another page directly in Webflow, and the layout broke (text running over the image). You told him not to edit in Webflow, and the decision was that quick changes go to staging and David cleans up and publishes. Later that day you said you want firmer guardrails on Webflow and Claude changes. A spoken rule won't hold the next time someone is in a hurry.",
+  "try": "Agree it with Adam first, then on Monday turn off the per-member \"can publish\" permission in Webflow's workspace member settings for everyone except you and David (available on Growth, Agency and Enterprise workspace plans; CMS items can still be published). Tell the team the path is staging, then a task for David.",
+  "source": ""
+ },
+ {
+  "id": "2026-11-30-5",
+  "week_of": "2026-11-30",
+  "category": "Meetings",
+  "title": "Give the longer Monday meeting a set agenda before trying it",
+  "detail": "On 12/1 you proposed replacing most of Adam's one-on-ones with a 1 to 1.5 hour Monday team meeting, and Elli was open to it. The 11/30 Monday meeting mixed everything in 30 minutes: priorities, Giving Tuesday, the Asana reorg, Agency OS setup, Claude project colors, and a debate on custom dashboard graphs, with nothing decided except USRF over Florida. Stretched to 90 minutes without structure, that becomes a longer status meeting. On 12/1 a call with Adam took the noon standup slot again.",
+  "try": "Before you take the proposal to Adam, write a one-page agenda: 15 minutes of each person's top two priorities and what they're waiting on, then two or three topics chosen by Friday, with strategy topics like go-to-market moved to a separate monthly session. Protect the noon build standup in the same proposal.",
+  "source": "Patrick Lencioni, Death by Meeting: the weekly tactical meeting starts with a quick round of priorities and builds its agenda from that, while strategic topics get their own longer meeting."
+ },
+ {
+  "id": "2026-11-30-6",
+  "week_of": "2026-11-30",
+  "category": "Leadership",
+  "title": "Have the role conversation with Jamie this week",
+  "detail": "Last week's plan was to wait until Jamie was back from travel on 12/3. She's back: at the 12/3 standup she said she'd been working nights to catch up, and she has one open task (Elli's SafeTraces logo). In the 12/1 subscriptions review Adam talked about next year's team shape, including Josh leaving, Jamie's role, and moving Dropbox files over to her. If she learns about changes from Asana assignments before she hears them from you, it will cost trust.",
+  "try": "Book 30 minutes with Jamie next week. Tell her plainly what you know and don't know about design work in 2027, ask where she wants to grow (she's been learning web design), and agree on what her next two weeks look like.",
+  "source": "Brené Brown, Dare to Lead: \"Clear is kind. Unclear is unkind.\" Leaving people to guess is not the kind option."
+ },
+ {
+  "id": "2026-11-30-7",
+  "week_of": "2026-11-30",
+  "category": "Launches",
+  "title": "Mark the ECA email command center launch",
+  "detail": "The email command center goes live on Vince's account today (12/4), after what you called on 12/1 \"the whole thing we've been trying to do for four months, five months.\" Peyton's \"Priority 1 - Email Command Center\" task dates to 7/13 and is still rolling with your other dates. This is a real launch that you and Peyton carried, and it could slip by quietly between the CRM demo and everything else.",
+  "try": "When the build-out finishes, close the Priority 1 task with three lines: what it does for ECA, who built it, and what it took. Share it at Monday's team meeting, and on the Tuesday 12/8 CRM walkthrough ask Vince what it has saved him so far.",
+  "source": ""
  }
 ]
