@@ -2206,8 +2206,8 @@
   "commitment": "Finish the Florida individual brand pages",
   "project": "Gators Rugby Alumni",
   "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-03"
+  "evidence": "No Asana activity since 12/3 standup, only due date moved to 12/4",
+  "checked_on": "2026-12-04"
  },
  {
   "id": "2026-12-03-blair-2",
@@ -2216,8 +2216,8 @@
   "commitment": "Get the ECA CRM buttoned up for a first look next week",
   "project": "ECA",
   "status": "progress",
-  "evidence": "CRM in good shape; Blair set Monday run-through with Peyton, Jose before Tuesday walkthrough (as of 7:15 pm)",
-  "checked_on": "2026-12-03"
+  "evidence": "ECA CRM run-through set 12/7 1 pm; Peyton, Jose accepted",
+  "checked_on": "2026-12-04"
  },
  {
   "id": "2026-12-03-blair-3",
@@ -2225,9 +2225,9 @@
   "person": "Blair",
   "commitment": "Work on madak.com updates",
   "project": "madak.com",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-03"
+  "status": "progress",
+  "evidence": "Adam sent CRAA page revisions 12/3 night; Blair on it, due 12/4",
+  "checked_on": "2026-12-04"
  },
  {
   "id": "2026-12-03-jamie-1",
@@ -2235,9 +2235,9 @@
   "person": "Jamie",
   "commitment": "Send Madison Design Build print items to Peyton",
   "project": "Madison Design Build",
-  "status": "handoff",
-  "evidence": "Print-ready cards handed to Peyton 11 am; Peyton sent to client, closed 5:22 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-03"
+  "status": "done",
+  "evidence": "Cards handed to Peyton 12/3; Peyton sent to client, closed task",
+  "checked_on": "2026-12-04"
  },
  {
   "id": "2026-12-03-jamie-2",
@@ -2246,8 +2246,8 @@
   "commitment": "Update USA Youth and High School T1 documents, return to Peyton",
   "project": "USA Youth & High School T1",
   "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-03"
+  "evidence": "No Jamie activity on T1 tasks since 12/3 standup",
+  "checked_on": "2026-12-04"
  },
  {
   "id": "2026-12-03-jamie-3",
@@ -2256,8 +2256,8 @@
   "commitment": "Work with Elli on the ~40-page deck for Safe Traces' new brand",
   "project": "Safe Traces",
   "status": "progress",
-  "evidence": "Elli assigned Jamie SafeTraces logo task with direction; idea review mid next week (as of 7:15 pm)",
-  "checked_on": "2026-12-03"
+  "evidence": "Elli assigned logo exploration 12/3; Jamie acked 12/4, review next week",
+  "checked_on": "2026-12-04"
  },
  {
   "id": "2026-12-03-david-1",
@@ -2266,7 +2266,7 @@
   "commitment": "Finish the Gators Instagram embeds; follow up with students for access",
   "project": "Gators Rugby Alumni",
   "status": "waiting",
-  "evidence": "Women's account ready via Zoe; still waiting on Pierce, David followed up (as of 7:15 pm)",
-  "checked_on": "2026-12-03"
+  "evidence": "Women's account ready; still waiting on Pierce, due moved to 12/4",
+  "checked_on": "2026-12-04"
  }
 ]
