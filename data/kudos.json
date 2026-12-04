@@ -862,5 +862,32 @@
   "why": "When Adam couldn't see the new USRF nav pages at 5:27 pm on 12/2, David had the links fixed and on staging by 7:23 pm, pulled Match Day Tents and YRI from the nav, owned missing the Fellowship page, and asked whether the Strive stats were current, whether the blogs should move, and whether to list pilot cities. Adam answered all three on 12/3, and the pilot cities turned out not to be ready to show.",
   "say": "Your questions on the USRF Fellowship move were spot on. Checking the stats and the pilot cities before carrying them over kept something unready off a live site.",
   "where": "1:1"
+ },
+ {
+  "id": "2026-12-04-david-1",
+  "date": "2026-12-04",
+  "person": "David",
+  "headline": "Closed the loop on the CAC app subdomain he proposed",
+  "why": "After the 11/12 outage he said the CAC app should live on app.cacwallpanels.com and he'd add the record. On 12/3 at 6:52 pm he added the app's DNS records in GoDaddy, confirmed the main site and email records were untouched, and told Peyton exactly what Naaman clicks next and that verification can take an hour. Peyton closed it the next morning.",
+  "say": "Nice follow-through on the CAC DNS. You called the app subdomain fix back in November, finished it without touching the site or email, and left Naaman instructions he can follow on his own.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-04-david-2",
+  "date": "2026-12-04",
+  "person": "David",
+  "headline": "Set a smarter reporting rhythm for Phinney Ridge",
+  "why": "When Peyton asked on 12/2 whether to skip December's Phinney Ridge growth report for the holidays, David suggested keeping every month on record to explain dips, reporting each month once its full data is in (December's in the first week of January), and adding a Q4 review at the same time. Peyton agreed and booked time with him to walk through step 2 of the new template, which he welcomed.",
+  "say": "Your answer to Peyton on the Phinney Ridge reports was sharp. Reporting on full months and folding in a Q4 review makes the reports more honest, and taking the time to walk her through the template is how this process actually sticks.",
+  "where": "1:1"
+ },
+ {
+  "id": "2026-12-04-jamie-1",
+  "date": "2026-12-04",
+  "person": "Jamie",
+  "headline": "Delivered Madison review cards that went straight to the client",
+  "why": "She committed at the 12/3 standup to get the Madison Design Build print items to Peyton, and before the call, at 11:03 am, had two print-ready Google review cards with the QR code in the folder. Nine minutes later Peyton replied \"These are perfect!! I just sent to the client.\" with no revisions.",
+  "say": "The Madison review cards landed perfectly. Peyton sent them to the client nine minutes after you handed them over, without a single change, and that's what a clean print handoff looks like.",
+  "where": "Team chat"
  }
 ]
