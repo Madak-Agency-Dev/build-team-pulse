@@ -889,5 +889,32 @@
   "why": "She committed at the 12/3 standup to get the Madison Design Build print items to Peyton, and before the call, at 11:03 am, had two print-ready Google review cards with the QR code in the folder. Nine minutes later Peyton replied \"These are perfect!! I just sent to the client.\" with no revisions.",
   "say": "The Madison review cards landed perfectly. Peyton sent them to the client nine minutes after you handed them over, without a single change, and that's what a clean print handoff looks like.",
   "where": "Team chat"
+ },
+ {
+  "id": "2026-12-07-jamie-1",
+  "date": "2026-12-07",
+  "person": "Jamie",
+  "headline": "Pitched Claude motion design as a 2027 Madak service",
+  "why": "She ran Friday's 12/4 team huddle with a short deck on Claude-built motion even after a curveball two weeks. She tied it to a real pain point (the USRF explainer video that had to go to an outside freelancer on a tight budget) and framed the offer as a motion identity system, not raw AI output. Adam said running motion through the build team with a plan could be much better.",
+  "say": "Your motion talk on Friday was the right pitch. You started from the USRF explainer pain we all remember and landed on why clients would come to us instead of prompting it themselves. Let's build on it together this month.",
+  "where": "Standup"
+ },
+ {
+  "id": "2026-12-07-david-1",
+  "date": "2026-12-07",
+  "person": "David",
+  "headline": "Redesigned Seattle Rugby's awards page and made every year match",
+  "why": "Asked for an award page update, he also cleaned up the design of Seattle Rugby's player season awards page on 12/3 (2:56 pm). When Kolya asked for the same look on past years, he applied it to every tab within the hour (5:41 pm). Kolya closed it 12/4: \"Looks great thank you.\"",
+  "say": "Nice work on the Seattle Rugby awards page. You went past the ask, cleaned up the design, then turned the older years around within an hour so the whole page looks consistent. Kolya noticed.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-07-david-2",
+  "date": "2026-12-07",
+  "person": "David",
+  "headline": "Fixed the USRF Hall of Fame link 39 minutes after Josh asked",
+  "why": "Josh forwarded the client's request on 12/3 at 11:56 am: send the HOF nomination button to the instruction page, not straight to the form. David had it updated by 12:35 pm and flagged that the Blank Worksheet link in the client's own email was broken too. Josh closed the task 12/4.",
+  "say": "Quick turnaround on the Hall of Fame button. You fixed it in under an hour and spotted that the client's own worksheet link was broken before they found out the hard way. That's the kind of catch that keeps USRF trusting us.",
+  "where": "Team chat"
  }
 ]
