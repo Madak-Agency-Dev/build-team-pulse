@@ -2205,9 +2205,9 @@
   "person": "Blair",
   "commitment": "Finish the Florida individual brand pages",
   "project": "Gators Rugby Alumni",
-  "status": "pending",
-  "evidence": "No Asana activity since 12/3 standup, only due date moved to 12/4",
-  "checked_on": "2026-12-04"
+  "status": "missed",
+  "evidence": "No Asana activity since 12/3; due pushed to 12/7. No standup 12/7 to confirm",
+  "checked_on": "2026-12-07"
  },
  {
   "id": "2026-12-03-blair-2",
@@ -2245,9 +2245,9 @@
   "person": "Jamie",
   "commitment": "Update USA Youth and High School T1 documents, return to Peyton",
   "project": "USA Youth & High School T1",
-  "status": "pending",
-  "evidence": "No Jamie activity on T1 tasks since 12/3 standup",
-  "checked_on": "2026-12-04"
+  "status": "missed",
+  "evidence": "No Jamie T1 activity since 12/3; Peyton moved T1 due dates to 12/16",
+  "checked_on": "2026-12-07"
  },
  {
   "id": "2026-12-03-jamie-3",
