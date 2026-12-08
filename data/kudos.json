@@ -916,5 +916,14 @@
   "why": "Josh forwarded the client's request on 12/3 at 11:56 am: send the HOF nomination button to the instruction page, not straight to the form. David had it updated by 12:35 pm and flagged that the Blank Worksheet link in the client's own email was broken too. Josh closed the task 12/4.",
   "say": "Quick turnaround on the Hall of Fame button. You fixed it in under an hour and spotted that the client's own worksheet link was broken before they found out the hard way. That's the kind of catch that keeps USRF trusting us.",
   "where": "Team chat"
+ },
+ {
+  "id": "2026-12-08-david-1",
+  "date": "2026-12-08",
+  "person": "David",
+  "headline": "Got both Gators Instagram feeds live after weeks of chasing",
+  "why": "He had the Instagram section built by 11/12, set up both Behold accounts 12/2, and kept texting the two students for 2FA codes until both answered. On 12/7 at 1:43 pm the men's and women's feeds went live on gatorsrugby.com, with a note on which Madak inbox owns each account and the logins saved in 1Password. Adam closed the task that evening.",
+  "say": "Nice work getting the Gators Instagram feeds live. Chasing two students for 2FA codes is thankless, and you stuck with it and still left a clean note on which inbox owns each account and where the logins are.",
+  "where": "Standup"
  }
 ]
