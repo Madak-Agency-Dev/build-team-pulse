@@ -2276,8 +2276,8 @@
   "commitment": "Finish the half-done brand/logo landing page for Jamie, likely 12/9",
   "project": "Madak",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "Due date moved to 12/9 only; no other Asana activity (as of 7:15 pm)",
+  "checked_on": "2026-12-08"
  },
  {
   "id": "2026-12-08-blair-2",
@@ -2286,8 +2286,8 @@
   "commitment": "Import ECA CRM data; possibly take the CRM live 12/8 or 12/9",
   "project": "ECA",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "ECA CRM task due date moved to 12/9; no import activity seen (as of 7:15 pm)",
+  "checked_on": "2026-12-08"
  },
  {
   "id": "2026-12-08-blair-3",
@@ -2295,9 +2295,9 @@
   "person": "Blair",
   "commitment": "Set up the ECA email system (Email Command Center)",
   "project": "ECA",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "progress",
+  "evidence": "Email system ran folder maps on Vince's live inbox at 6:40 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-08"
  },
  {
   "id": "2026-12-08-blair-4",
@@ -2305,9 +2305,9 @@
   "person": "Blair",
   "commitment": "Start Seafresh site development",
   "project": "Seafresh Group",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "progress",
+  "evidence": "Seafresh dev preview posted; to button up 12/9 pending client feedback (as of 7:15 pm)",
+  "checked_on": "2026-12-08"
  },
  {
   "id": "2026-12-08-blair-5",
@@ -2316,8 +2316,8 @@
   "commitment": "Finish adding the remaining ~60 client vaults to 1Password by 12/9",
   "project": "Madak",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-08"
  },
  {
   "id": "2026-12-08-david-1",
@@ -2325,9 +2325,9 @@
   "person": "David",
   "commitment": "Finish ECA privacy policy and Lighthouse pass on all pages",
   "project": "ECA",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "done",
+  "evidence": "Privacy Policy and Lighthouse tasks closed 12:47 and 1:11 pm; ECA site launched (as of 7:15 pm)",
+  "checked_on": "2026-12-08"
  },
  {
   "id": "2026-12-08-david-2",
@@ -2335,9 +2335,9 @@
   "person": "David",
   "commitment": "Apply Peyton's ECA edits (dealer page map, button and body copy) when received",
   "project": "ECA",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "handoff",
+  "evidence": "Vince's Dec 8 edits live; reassigned to Peyton with territory questions (as of 7:15 pm)",
+  "checked_on": "2026-12-08"
  },
  {
   "id": "2026-12-08-david-3",
@@ -2345,9 +2345,9 @@
   "person": "David",
   "commitment": "Build SCAF new pages and CMS integration",
   "project": "SCAF",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "handoff",
+  "evidence": "Giving landing plus 6 CMS pages built; handed to Elli for client content (as of 7:15 pm)",
+  "checked_on": "2026-12-08"
  },
  {
   "id": "2026-12-08-david-4",
@@ -2355,9 +2355,9 @@
   "person": "David",
   "commitment": "SEO check-ins and issue cleanup across this week's 4 SEO projects",
   "project": "SEO",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "progress",
+  "evidence": "CTI Transport technical-fix SEO task updated 7:03 pm, still open (as of 7:15 pm)",
+  "checked_on": "2026-12-08"
  },
  {
   "id": "2026-12-08-jamie-1",
@@ -2366,8 +2366,8 @@
   "commitment": "Make Western blue and white dinner auction graphics; edit roster images",
   "project": "Western Rugby Alumni",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-08"
  },
  {
   "id": "2026-12-08-jamie-2",
@@ -2376,8 +2376,8 @@
   "commitment": "Keep building the Safe Traces deck as client content arrives",
   "project": "Safe Traces",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-08"
  },
  {
   "id": "2026-12-08-jamie-3",
@@ -2386,7 +2386,7 @@
   "commitment": "Talk to Adam about leaving Dropbox; test Adobe files on Google Drive 12/9",
   "project": "Madak",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-08"
  }
 ]
