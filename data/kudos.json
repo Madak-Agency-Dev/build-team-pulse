@@ -925,5 +925,50 @@
   "why": "He had the Instagram section built by 11/12, set up both Behold accounts 12/2, and kept texting the two students for 2FA codes until both answered. On 12/7 at 1:43 pm the men's and women's feeds went live on gatorsrugby.com, with a note on which Madak inbox owns each account and the logins saved in 1Password. Adam closed the task that evening.",
   "say": "Nice work getting the Gators Instagram feeds live. Chasing two students for 2FA codes is thankless, and you stuck with it and still left a clean note on which inbox owns each account and where the logins are.",
   "where": "Standup"
+ },
+ {
+  "id": "2026-12-09-david-1",
+  "date": "2026-12-09",
+  "person": "David",
+  "headline": "Built SCAF's giving section and a training guide in four hours",
+  "why": "On 12/8 (2:53 pm) he handed Elli a new Giving landing page plus 6 CMS giving pages, a CMS pop-up and count-up stats, with step-by-step notes for training Kirsti, a list of content still needed and a launch checklist with the 301 redirect. He logged 4 hours and Elli replied \"again you da best.\"",
+  "say": "The SCAF giving handoff was a model one. Pages that hide empty sections, a how-to Elli can use to train Kirsti, and a launch checklist, all in four hours. That's exactly how I want builds handed back.",
+  "where": "Standup"
+ },
+ {
+  "id": "2026-12-09-david-2",
+  "date": "2026-12-09",
+  "person": "David",
+  "headline": "Caught ECA territory mismatches before the client did",
+  "why": "After launching ECA, he had Vince's 12/8 edits (brand maps, CTAs, contact form option) live by 5:16 pm and flagged that ECA's maps and old site disagree on Wood-Mode (Wyoming) and Danver, Brown Jordan and Trex (Michigan), that Fittings has no territories, and that Devan should check spam for the new website@ inbox.",
+  "say": "Good eye on the ECA territories. Spotting that the maps and the old site don't match on Wyoming and Michigan is the kind of thing that saves a rep an awkward call, and the heads-up about Devan's spam folder was a nice touch.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-09-david-3",
+  "date": "2026-12-09",
+  "person": "David",
+  "headline": "Took CTI Transport to zero site errors and got it indexed",
+  "why": "In the December CTI check (closed 7:20 pm on 12/8) he compressed the homepage patterns from 3.76 MB to 2.18 MB, fixed the placeholder image error and FAQ link, and noticed only the homepage was indexed with no sitemap submitted, so he submitted it and requested indexing for /careers.",
+  "say": "Finding that CTI only had its homepage indexed and no sitemap submitted is a real catch, not just a cleanup. Zero errors and a lighter homepage on top of it, nice work.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-09-jamie-1",
+  "date": "2026-12-09",
+  "person": "Jamie",
+  "headline": "Flagged the Adobe file risk before we drop Dropbox",
+  "why": "At the 12/8 standup she warned that Adobe files have come back corrupt from Google Drive and OneDrive in her past jobs, offered to test it before the switch, and suggested a free Dropbox account for the few large files with her own hard drives as backup.",
+  "say": "Thanks for raising the Adobe corruption issue before we cut Dropbox. Testing it first and having a free-plan fallback ready is the right way to save Adam the money without risking our source files.",
+  "where": "1:1"
+ },
+ {
+  "id": "2026-12-09-jamie-2",
+  "date": "2026-12-09",
+  "person": "Jamie",
+  "headline": "Turned Western's roster photos around overnight",
+  "why": "Kolya sent her the Western roster image edits at 6:18 pm on 12/7. By 9:45 am on 12/8 she had the 6 new player images in the shared folder and handed back, and Kolya had all the updates on the site that afternoon ahead of the blue and white dinner.",
+  "say": "The Western roster photos were back to Kolya before standup, which let her get the site updated the same day. Quick, quiet work like that keeps the dinner push moving.",
+  "where": "Team chat"
  }
 ]
