@@ -2388,5 +2388,95 @@
   "status": "progress",
   "evidence": "Drive migration started; daily upload limit forces phased move per 12/9 notes",
   "checked_on": "2026-12-09"
+ },
+ {
+  "id": "2026-12-09-blair-1",
+  "standup_date": "2026-12-09",
+  "person": "Blair",
+  "commitment": "Finish Ultra Natural site development",
+  "project": "Seafresh Group",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-09"
+ },
+ {
+  "id": "2026-12-09-blair-2",
+  "standup_date": "2026-12-09",
+  "person": "Blair",
+  "commitment": "Fix ECA email sorting issues with Vince (Email Command Center)",
+  "project": "ECA",
+  "status": "progress",
+  "evidence": "Sorting fixed, Vince's priority rules added; he still flags old-inbox mail (as of 7:15 pm)",
+  "checked_on": "2026-12-09"
+ },
+ {
+  "id": "2026-12-09-blair-3",
+  "standup_date": "2026-12-09",
+  "person": "Blair",
+  "commitment": "Finish the Florida Gators brand page",
+  "project": "Gators Rugby Alumni",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-09"
+ },
+ {
+  "id": "2026-12-09-david-1",
+  "standup_date": "2026-12-09",
+  "person": "David",
+  "commitment": "Record a Loom showing Ride the Tide how to update their site",
+  "project": "Ride the Tide Collective",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-09"
+ },
+ {
+  "id": "2026-12-09-david-2",
+  "standup_date": "2026-12-09",
+  "person": "David",
+  "commitment": "Make JMU page design tweaks",
+  "project": "JMU Rugby",
+  "status": "handoff",
+  "evidence": "In Memoriam and home page tweaks done; handed to Elli 4:27 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-09"
+ },
+ {
+  "id": "2026-12-09-david-3",
+  "standup_date": "2026-12-09",
+  "person": "David",
+  "commitment": "Edit the Pacific NW Hall of Fame page",
+  "project": "Seattle Sports Commission",
+  "status": "handoff",
+  "evidence": "2027 PNW Football HOF page built; with Elli for 2026 content (as of 7:15 pm)",
+  "checked_on": "2026-12-09"
+ },
+ {
+  "id": "2026-12-09-jamie-1",
+  "standup_date": "2026-12-09",
+  "person": "Jamie",
+  "commitment": "Work with GIO on USA Youth & High School documents",
+  "project": "USA Youth & High School Rugby",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-09"
+ },
+ {
+  "id": "2026-12-09-jamie-2",
+  "standup_date": "2026-12-09",
+  "person": "Jamie",
+  "commitment": "Ask Adam about wrong fonts/colors on Western flyer; check design system version",
+  "project": "Western Rugby Alumni",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-09"
+ },
+ {
+  "id": "2026-12-09-jamie-3",
+  "standup_date": "2026-12-09",
+  "person": "Jamie",
+  "commitment": "Finish top group of Madak content templates; tag Blair when done",
+  "project": "Madak",
+  "status": "progress",
+  "evidence": "Phinney Ridge template description added 4:48 pm; Blair not tagged yet (as of 7:15 pm)",
+  "checked_on": "2026-12-09"
  }
 ]
