@@ -2395,9 +2395,9 @@
   "person": "Blair",
   "commitment": "Finish Ultra Natural site development",
   "project": "Seafresh Group",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-09"
+  "status": "missed",
+  "evidence": "No Asana or email activity; due moved to 12/10. No 12/10 standup to confirm",
+  "checked_on": "2026-12-10"
  },
  {
   "id": "2026-12-09-blair-2",
@@ -2405,9 +2405,9 @@
   "person": "Blair",
   "commitment": "Fix ECA email sorting issues with Vince (Email Command Center)",
   "project": "ECA",
-  "status": "progress",
-  "evidence": "Sorting fixed, Vince's priority rules added; he still flags old-inbox mail (as of 7:15 pm)",
-  "checked_on": "2026-12-09"
+  "status": "done",
+  "evidence": "Blair 12/10: done after day of fixes with Vince; Peyton asks re Devan",
+  "checked_on": "2026-12-10"
  },
  {
   "id": "2026-12-09-blair-3",
@@ -2415,9 +2415,9 @@
   "person": "Blair",
   "commitment": "Finish the Florida Gators brand page",
   "project": "Gators Rugby Alumni",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-09"
+  "status": "missed",
+  "evidence": "No Gators page activity in Asana; due moved to 12/10. No 12/10 standup",
+  "checked_on": "2026-12-10"
  },
  {
   "id": "2026-12-09-david-1",
@@ -2425,9 +2425,9 @@
   "person": "David",
   "commitment": "Record a Loom showing Ride the Tide how to update their site",
   "project": "Ride the Tide Collective",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-09"
+  "status": "handoff",
+  "evidence": "Loom training video posted 12/9, assigned to Elli to send client",
+  "checked_on": "2026-12-10"
  },
  {
   "id": "2026-12-09-david-2",
@@ -2436,8 +2436,8 @@
   "commitment": "Make JMU page design tweaks",
   "project": "JMU Rugby",
   "status": "handoff",
-  "evidence": "In Memoriam and home page tweaks done; handed to Elli 4:27 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-09"
+  "evidence": "In Memoriam and home page tweaks handed to Elli 12/9; no reply yet",
+  "checked_on": "2026-12-10"
  },
  {
   "id": "2026-12-09-david-3",
@@ -2446,8 +2446,8 @@
   "commitment": "Edit the Pacific NW Hall of Fame page",
   "project": "Seattle Sports Commission",
   "status": "handoff",
-  "evidence": "2027 PNW Football HOF page built; with Elli for 2026 content (as of 7:15 pm)",
-  "checked_on": "2026-12-09"
+  "evidence": "2027 PNW HOF page built; with Elli 12/9 for 2026 content",
+  "checked_on": "2026-12-10"
  },
  {
   "id": "2026-12-09-jamie-1",
@@ -2455,9 +2455,9 @@
   "person": "Jamie",
   "commitment": "Work with GIO on USA Youth & High School documents",
   "project": "USA Youth & High School Rugby",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-09"
+  "status": "missed",
+  "evidence": "No Jamie activity on YHS docs in Asana since 12/9. No 12/10 standup",
+  "checked_on": "2026-12-10"
  },
  {
   "id": "2026-12-09-jamie-2",
@@ -2465,9 +2465,9 @@
   "person": "Jamie",
   "commitment": "Ask Adam about wrong fonts/colors on Western flyer; check design system version",
   "project": "Western Rugby Alumni",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-09"
+  "status": "done",
+  "evidence": "Talked to Adam; flyer updated to new branding 12/9 per Asana comment",
+  "checked_on": "2026-12-10"
  },
  {
   "id": "2026-12-09-jamie-3",
@@ -2476,7 +2476,7 @@
   "commitment": "Finish top group of Madak content templates; tag Blair when done",
   "project": "Madak",
   "status": "progress",
-  "evidence": "Phinney Ridge template description added 4:48 pm; Blair not tagged yet (as of 7:15 pm)",
-  "checked_on": "2026-12-09"
+  "evidence": "Madison and GemaTEG template descriptions added 12/10; Blair not tagged yet",
+  "checked_on": "2026-12-10"
  }
 ]
