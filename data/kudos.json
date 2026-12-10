@@ -970,5 +970,32 @@
   "why": "Kolya sent her the Western roster image edits at 6:18 pm on 12/7. By 9:45 am on 12/8 she had the 6 new player images in the shared folder and handed back, and Kolya had all the updates on the site that afternoon ahead of the blue and white dinner.",
   "say": "The Western roster photos were back to Kolya before standup, which let her get the site updated the same day. Quick, quiet work like that keeps the dinner push moving.",
   "where": "Team chat"
+ },
+ {
+  "id": "2026-12-10-david-1",
+  "date": "2026-12-10",
+  "person": "David",
+  "headline": "Caught a missing H1 before Madison's city pages went out",
+  "why": "Publishing Madison Design Build's Bellevue, Kirkland, Redmond and Full Scope updates on 12/8 (5:36 pm), he found the Full Scope headline had saved as a paragraph, leaving the page with no H1, fixed it, and added the new Seattle question to the FAQ schema so it covers all 11. In the same month's tech check (SE Ranking 90) he fixed alt text on 8 photos, the /faq H1 and two redirects, and flagged 4 thin portfolio pages Google hasn't indexed; Peyton closed both tasks 12/9.",
+  "say": "Your Madison QA on 12/8 caught the Full Scope page with no H1 before anyone else saw it, and you got the FAQ schema to all 11 questions. That kind of checking is why our SEO clients hold their scores.",
+  "where": "Standup"
+ },
+ {
+  "id": "2026-12-10-david-2",
+  "date": "2026-12-10",
+  "person": "David",
+  "headline": "Took Elli's JMU design notes and offered to go further",
+  "why": "Elli sent video feedback on JMU's spacing at 6:04 pm on 12/8. By 2:32 pm on 12/9 he had rebuilt the Hall of Fame page to use the full width with tabs for the All-Decades teams, and by 4:27 pm had reworked In Memoriam and fixed the home page footer and section widths, while being straight that uneven card content was the real problem and offering to tighten the whole site.",
+  "say": "I saw how you handled Elli's JMU notes: tabs on the All-Decades teams, the widths fixed, and an honest read on why In Memoriam still feels off. Offering to tighten the whole site is the right instinct, so let's talk about when.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-10-jamie-1",
+  "date": "2026-12-10",
+  "person": "Jamie",
+  "headline": "Art-directed the Blue and White Dinner page on the web",
+  "why": "Reviewing David's draft of Western's 2027 Blue and White Dinner page, she asked on 12/9 (3:53 pm) for her logo lockup in the header. Once it was live (6:12 pm) she looked again and on 12/10 (9:41 am) pointed out the fundraising goal was getting lost in the header and supplied a graphic to make it stand out.",
+  "say": "Good eye on the Blue and White Dinner page. You didn't stop once your lockup was in: you saw the goal getting lost in the header and fixed what the page is for. That's web design thinking.",
+  "where": "Direct message"
  }
 ]
