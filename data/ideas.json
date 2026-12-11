@@ -376,5 +376,59 @@
   "detail": "The email command center goes live on Vince's account today (12/4), after what you called on 12/1 \"the whole thing we've been trying to do for four months, five months.\" Peyton's \"Priority 1 - Email Command Center\" task dates to 7/13 and is still rolling with your other dates. This is a real launch that you and Peyton carried, and it could slip by quietly between the CRM demo and everything else.",
   "try": "When the build-out finishes, close the Priority 1 task with three lines: what it does for ECA, who built it, and what it took. Share it at Monday's team meeting, and on the Tuesday 12/8 CRM walkthrough ask Vince what it has saved him so far.",
   "source": ""
+ },
+ {
+  "id": "2026-12-07-1",
+  "week_of": "2026-12-07",
+  "category": "Leadership",
+  "title": "Name the one thing that will land today",
+  "detail": "At the 12/8 standup you took on five things (Jamie's page, the ECA CRM import and go-live, the email system, starting Seafresh, the last ~60 1Password vaults) and said up front the page would \"probably be tomorrow.\" By 12/9 one had landed; on 12/9 you named three more and one landed. David's commitments mostly landed or were handed off on time. Your 15 open tasks now all show due 12/11, so neither the list nor the dates tell anyone what you'll actually finish.",
+  "try": "At Monday's standup, say the one thing that will be done by end of day and the one thing you're deliberately not touching. Report on that one thing Tuesday before anything else.",
+  "source": "Greg McKeown, Essentialism: do less but better, and explicitly choose the few things that matter instead of spreading effort across everything."
+ },
+ {
+  "id": "2026-12-07-2",
+  "week_of": "2026-12-07",
+  "category": "Process",
+  "title": "Turn Thursday's catchup into the website process v1",
+  "detail": "In the 12/10 catchup you and David agreed on concrete fixes: a strategist/designer/dev huddle after InfoArc, a signed-off design before dev, designing every CMS item with real content (Claude can fill them), a check that strategist-collected access actually works (ECA's GoDaddy held the wrong domain), and a standard list of about 20 client questions. Your tasks \"Define new web design process, tools, and timeline expectations\" and \"Define website process outside of Webflow\" are already open and rolling. The conversation did the hard part; it's lost if it stays in a transcript.",
+  "try": "Have Claude draft a one-page process from the 12/10 transcript, mark it v1, send it to David and Elli by Tuesday for edits, then add the two meetings and the access check as sections in the Website Build Template and close those two define tasks.",
+  "source": "Basecamp, Shape Up: shape the work (solution, rough edges, rabbit holes) before it's handed to the team to build, so builders aren't discovering the problem mid-build."
+ },
+ {
+  "id": "2026-12-07-3",
+  "week_of": "2026-12-07",
+  "category": "Feedback",
+  "title": "Tell David which of his fixes you're acting on first",
+  "detail": "David was candid on 12/10: Ride the Tide's 160 uncollected podcast episodes, 3 to 4 hours a week of post-launch changes since September, 10 to 15 tasks arriving over a weekend, and same-day builds off mockups that come back as fix tasks. He also brought solutions. People keep giving that kind of feedback only when they see it change something.",
+  "try": "By Tuesday, send David three lines: what you heard, the first change you're making and when (for example, the pre-design huddle on the next website kickoff), and one thing you're not changing yet and why.",
+  "source": "Kim Scott, Radical Candor: when you ask for criticism, reward the candor by visibly acting on it, or people stop offering it."
+ },
+ {
+  "id": "2026-12-07-4",
+  "week_of": "2026-12-07",
+  "category": "Launches",
+  "title": "Give Ride the Tide a finish line",
+  "detail": "Ride the Tide was due around September and David was still making layout changes in December, 3 to 4 hours a week by his estimate; on 12/9 he recorded the client's training Loom and handed it to Elli. A site that never closes takes the launch feeling away from the person who built it, and the hours come straight out of new design work (you'd like David closer to 20 design hours a week in 2027).",
+  "try": "With Elli, list what's genuinely left on Ride the Tide, pick a close date, and have her tell the client that after it, changes go through a paid block of hours. On close day, post the live link and David's name in the team chat.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-07-5",
+  "week_of": "2026-12-07",
+  "category": "Leadership",
+  "title": "Finish Jamie's brand pages before her role changes",
+  "detail": "Jamie's Brand/Logo Landing Pages task has been with you since 11/11. On 12/8 you told her it was half done and would be finished 12/9; it rolled to 12/10 and is now due 12/11. The 12/7 leadership meeting confirmed she's moving to as-needed contractor status. If the pages she designed while learning web design go live after she's stepped back, she never sees the result.",
+  "try": "Finish the pages first thing Monday before email, send Jamie the live link, and credit her at the next team meeting. If you haven't had last week's role conversation with her yet, have it in the same week.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-07-6",
+  "week_of": "2026-12-07",
+  "category": "Culture",
+  "title": "Swap one design in progress with David each week",
+  "detail": "On 12/10 David said he'd like more casual design collaboration, like trading ideas on a section that's not working, and your own next step was to share your design work with him more often. You also noted you run many Claude sessions in parallel while he works single-focus and detail-first, which is exactly the eye your fast work benefits from. His signing tool is already featured on Claude's Explore page.",
+  "try": "Next week, send David one section you're unsure about (Ultra Natural or the madak.com service templates) and ask for 15 minutes of blunt notes. Offer the same for whatever he's designing.",
+  "source": "Ed Catmull, Creativity, Inc.: Pixar's Braintrust gives candid peer notes on work in progress, and the creator decides what to do with them."
  }
 ]
