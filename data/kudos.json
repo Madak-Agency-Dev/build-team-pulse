@@ -997,5 +997,41 @@
   "why": "Reviewing David's draft of Western's 2027 Blue and White Dinner page, she asked on 12/9 (3:53 pm) for her logo lockup in the header. Once it was live (6:12 pm) she looked again and on 12/10 (9:41 am) pointed out the fundraising goal was getting lost in the header and supplied a graphic to make it stand out.",
   "say": "Good eye on the Blue and White Dinner page. You didn't stop once your lockup was in: you saw the goal getting lost in the header and fixed what the page is for. That's web design thinking.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-11-david-1",
+  "date": "2026-12-11",
+  "person": "David",
+  "headline": "Built a signing tool good enough for Claude's Explore page",
+  "why": "In the 12/10 catchup he mentioned, almost in passing, that his Seattle Sports Commission signature tool is featured on Claude's Explore page. A visitor signs, it saves an image of the signature to the CMS, updates the live count, and sends Elli each one to approve first. It's been running on the site for months.",
+  "say": "Your Sports Commission signing tool is on Claude's Explore page: basically our own DocuSign, with Elli approving each signature before it shows. That's the kind of thing I want the whole team to see, so please show it off when you build stuff like this.",
+  "where": "Standup"
+ },
+ {
+  "id": "2026-12-11-david-2",
+  "date": "2026-12-11",
+  "person": "David",
+  "headline": "Caught CAC's name mix-up and hid a page Google had found",
+  "why": "In his December CAC check (12/8) he saw the blog said Anvil 26 while rental listings said Element 26, and found a Rapid Framing System page that nothing linked to but Google was already showing. Once Peyton got answers, he fixed the last Element 26 mention on 12/10, took the page down with a redirect to Wall Panels, and left steps for putting it back at launch.",
+  "say": "Checking CAC's rental listings against our blog to catch the Anvil/Element mix-up went past a normal site check. Redirecting the Rapid Framing page and leaving Peyton the steps to bring it back was a nice touch.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-11-david-3",
+  "date": "2026-12-11",
+  "person": "David",
+  "headline": "Gave straight answers on scope bloat and how to fix it",
+  "why": "In the 12/10 catchup he talked openly about the weeks he spent using Claude to gather about 160 Ride the Tide podcast episodes nobody had collected, and the 3 to 4 hours a week of post-launch changes since September. He also came with fixes: 2 to 3 design rounds, 1 or 2 dev rounds, a check-in before design and a group chat for each client.",
+  "say": "Thanks for being so straight with me Thursday. Pulling those 160 Ride the Tide episodes together without complaining was a lot, and your ideas on revision limits and client chats are going into how we run projects next year.",
+  "where": "1:1"
+ },
+ {
+  "id": "2026-12-11-jamie-1",
+  "date": "2026-12-11",
+  "person": "Jamie",
+  "headline": "Kept Western's sponsorship sheet on the new brand",
+  "why": "Working on the Western Save the Date, she saw on 12/8 that the sponsorship sheet used the wrong font and the old style, and sent Josh both versions to choose from. On 12/9 she checked with Adam, moved the sheet to the newer darker style and updated the logo layout, and Josh closed it on 12/10.",
+  "say": "Catching that the Western sponsorship sheet was on the wrong font and old style, and sending Josh both versions, made it an easy call. Keeping a client's brand consistent across every piece is a big part of the job.",
+  "where": "Direct message"
  }
 ]
