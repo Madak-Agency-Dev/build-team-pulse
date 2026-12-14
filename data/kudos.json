@@ -1033,5 +1033,32 @@
   "why": "Working on the Western Save the Date, she saw on 12/8 that the sponsorship sheet used the wrong font and the old style, and sent Josh both versions to choose from. On 12/9 she checked with Adam, moved the sheet to the newer darker style and updated the logo layout, and Josh closed it on 12/10.",
   "say": "Catching that the Western sponsorship sheet was on the wrong font and old style, and sending Josh both versions, made it an easy call. Keeping a client's brand consistent across every piece is a big part of the job.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-14-david-1",
+  "date": "2026-12-14",
+  "person": "David",
+  "headline": "Proved Ride the Tide's archive was findable, not broken",
+  "why": "When the client worried ChatGPT couldn't see her older episodes, he checked it himself on 12/9: real pagination links, every episode a normal link, a live sitemap listing about 183 episodes and 28 posts, and robots.txt open to AI crawlers. He explained why ChatGPT's browsing isn't a fair test and pointed her to Search Console, and Elli closed it 12/11.",
+  "say": "Your answer on Ride the Tide's ChatGPT worry was the best kind: you checked the pagination, sitemap and robots.txt yourself, then explained why ChatGPT browsing isn't a real test. Clients are going to ask this more, and that write-up is how we should answer it.",
+  "where": "Standup"
+ },
+ {
+  "id": "2026-12-14-david-2",
+  "date": "2026-12-14",
+  "person": "David",
+  "headline": "Had Glass Quest's new popup live within the hour",
+  "why": "He put the 2027 'site being updated' copy on staging at 3:36 pm on 12/10. Peyton passed on the client's okay at 5:21 pm and he had it live at 6:18 pm, after hours, so Peyton could close it first thing 12/11.",
+  "say": "Thanks for getting the Glass Quest popup live less than an hour after Jessica signed off, even though it was after five. Peyton walked in Friday with it already done.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-14-david-3",
+  "date": "2026-12-14",
+  "person": "David",
+  "headline": "Found the youth award ad when Elli couldn't",
+  "why": "Elli asked on 12/8 for help because she didn't know which Seattle Sports pages had the youth award ad. On 12/9 he checked the site, found it only on the Sports Star 2027 page, swapped in the Photo ad so it matched every other page, and told her nothing else needed changing.",
+  "say": "Thanks for chasing down the youth award ad for Elli. Checking the whole site and telling her it was only on one page saved her a guessing game.",
+  "where": "Direct message"
  }
 ]
