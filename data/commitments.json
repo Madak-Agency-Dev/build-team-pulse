@@ -2478,5 +2478,45 @@
   "status": "progress",
   "evidence": "Madison and GemaTEG template descriptions added 12/10; Blair not tagged yet",
   "checked_on": "2026-12-10"
+ },
+ {
+  "id": "2026-12-14-blair-1",
+  "standup_date": "2026-12-14",
+  "person": "Blair",
+  "commitment": "Review Jamie's completed brand logo pages over the coming week",
+  "project": "Madak",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-14-jamie-1",
+  "standup_date": "2026-12-14",
+  "person": "Jamie",
+  "commitment": "Finish last 4 brand logo pages (SeaFresh + 3 rugby brands); tag Blair on unfinished ones",
+  "project": "Madak",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-14-jamie-2",
+  "standup_date": "2026-12-14",
+  "person": "Jamie",
+  "commitment": "Do Adam's Arrowhead campaign work, all in Claude, by 12/28",
+  "project": "Arrowhead Ranch",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-14-jamie-3",
+  "standup_date": "2026-12-14",
+  "person": "Jamie",
+  "commitment": "Continue Dropbox to Google Drive migration; send Blair a Loom/status note if it won't finish",
+  "project": "Madak",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
  }
 ]
