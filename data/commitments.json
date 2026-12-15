@@ -2485,9 +2485,9 @@
   "person": "Blair",
   "commitment": "Review Jamie's completed brand logo pages over the coming week",
   "project": "Madak",
-  "status": "pending",
-  "evidence": "Only change: Blair moved Brand/Logo Landing Pages task due date to Thursday (as of 7:15 pm)",
-  "checked_on": "2026-12-14"
+  "status": "waiting",
+  "evidence": "Pages not finished yet; Blair off 12/15; task due moved to 12/17",
+  "checked_on": "2026-12-15"
  },
  {
   "id": "2026-12-14-jamie-1",
@@ -2495,9 +2495,9 @@
   "person": "Jamie",
   "commitment": "Finish last 4 brand logo pages (SeaFresh + 3 rugby brands); tag Blair on unfinished ones",
   "project": "Madak",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-14"
+  "status": "progress",
+  "evidence": "Self-assigned JMU logo page 12/15, due moved to 12/18; none finished yet",
+  "checked_on": "2026-12-15"
  },
  {
   "id": "2026-12-14-jamie-2",
@@ -2505,9 +2505,9 @@
   "person": "Jamie",
   "commitment": "Do Adam's Arrowhead campaign work, all in Claude, by 12/28",
   "project": "Arrowhead Ranch",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-14"
+  "status": "missed",
+  "evidence": "No Arrowhead activity in Asana or email by 12/15 (due 12/28); no standup",
+  "checked_on": "2026-12-15"
  },
  {
   "id": "2026-12-14-jamie-3",
@@ -2515,8 +2515,8 @@
   "person": "Jamie",
   "commitment": "Continue Dropbox to Google Drive migration; send Blair a Loom/status note if it won't finish",
   "project": "Madak",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-14"
+  "status": "missed",
+  "evidence": "No migration activity or status note in Asana/email by 12/15; no standup",
+  "checked_on": "2026-12-15"
  }
 ]
