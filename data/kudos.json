@@ -1060,5 +1060,41 @@
   "why": "Elli asked on 12/8 for help because she didn't know which Seattle Sports pages had the youth award ad. On 12/9 he checked the site, found it only on the Sports Star 2027 page, swapped in the Photo ad so it matched every other page, and told her nothing else needed changing.",
   "say": "Thanks for chasing down the youth award ad for Elli. Checking the whole site and telling her it was only on one page saved her a guessing game.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-15-david-1",
+  "date": "2026-12-15",
+  "person": "David",
+  "headline": "Built Gators a tournament card that runs itself",
+  "why": "Josh asked on 12/11 for a tournament card. On 12/14 (3:33 pm) David shipped it as a Tournament switch in the Matches CMS with help text, moved four events onto it, rescued a Sunshine 7s entry that had been sitting blank in draft, and made the Men's and Women's Schedule links follow the current season automatically. When Adam asked to hide the two FCC playoff games that evening, he saved them as drafts so they can come back once the spring dates are set.",
+  "say": "The Gators tournament card was a small request and you turned it into something the client can run: a CMS switch with help text, and schedule links that roll over to the new season on their own. Building it so nobody has to remember to update it later is exactly how I want us working.",
+  "where": "Standup"
+ },
+ {
+  "id": "2026-12-15-david-2",
+  "date": "2026-12-15",
+  "person": "David",
+  "headline": "Found the real cause of JMU's roster page glitch",
+  "why": "Elli asked on 12/14 (3:08 pm) for a look at the JMU 2025-26 season page sooner rather than later. By 7:15 pm he had traced it to the Player Awards cards using a 'Has Image' variant on items with no images and switched them, then fixed a 'Florida' mix-up on the page Elli spotted. Elli thanked him for catching a second mistake she had missed.",
+  "say": "Nice work on the JMU roster page Monday night. You found the actual cause, the image variant on cards with no images, instead of patching how it looked, and you caught a second mistake Elli had missed.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-15-david-3",
+  "date": "2026-12-15",
+  "person": "David",
+  "headline": "Gave Stanwood's client only the access she needed",
+  "why": "To give Jessica sign-up data from stanwoodcamanotroll.com, he made a dedicated Site API token named 'Sign-up sheet' with Forms set to read-only (12/10), held the task open until she confirmed it worked, then closed it with proof on 12/14.",
+  "say": "Small thing, but I noticed you gave Jessica a read-only Forms token just for her sign-up sheet instead of broad site access, and waited for her to confirm it worked before closing. That's the right habit with client credentials.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-15-jamie-1",
+  "date": "2026-12-15",
+  "person": "Jamie",
+  "headline": "Took on the Dropbox to Drive move as her own",
+  "why": "In the 12/14 standup she said she put in about 12 hours on the migration Friday, leaving her computer running overnight, and had moved two folders (about 200 GB) by Monday morning. She also flagged that Drive's 700 GB cap locks everyone out for the day if crossed, and offered a Loom or task note on where things stand if it doesn't finish.",
+  "say": "Thank you for how you're handling the Drive move. Running it overnight, keeping us under the 700 GB cap so nobody gets locked out, and planning a handoff note if it runs over is a lot of care for an unglamorous job, and I don't take it for granted.",
+  "where": "Direct message"
  }
 ]
