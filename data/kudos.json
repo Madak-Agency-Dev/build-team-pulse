@@ -1096,5 +1096,14 @@
   "why": "In the 12/14 standup she said she put in about 12 hours on the migration Friday, leaving her computer running overnight, and had moved two folders (about 200 GB) by Monday morning. She also flagged that Drive's 700 GB cap locks everyone out for the day if crossed, and offered a Loom or task note on where things stand if it doesn't finish.",
   "say": "Thank you for how you're handling the Drive move. Running it overnight, keeping us under the 700 GB cap so nobody gets locked out, and planning a handoff note if it runs over is a lot of care for an unglamorous job, and I don't take it for granted.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-16-david-1",
+  "date": "2026-12-16",
+  "person": "David",
+  "headline": "Tied off the Strive move into USRF in one sitting",
+  "why": "On 12/14 between 1:06 and 1:23 pm he confirmed all three Strive domains are set to expire May 22, 2027 (with a screenshot), restructured the USRF nav for Elli and pushed it live, and restored the 2025 990 that had fallen off in the transition. When Adam asked about strive.rugby at 7:00 pm he answered by 7:02, and Adam closed it on 12/15 with \"David scheduled everything to expire in May 2027, so we are good to go.\"",
+  "say": "Thanks for tying off the Strive loose ends on Monday. Checking the domain expirations, getting the 990 back up and redoing the USRF nav in one go meant Adam could close the Strive cancellation without chasing anything.",
+  "where": "Direct message"
  }
 ]
