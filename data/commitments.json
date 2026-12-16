@@ -2518,5 +2518,75 @@
   "status": "missed",
   "evidence": "No migration activity or status note in Asana/email by 12/15; no standup",
   "checked_on": "2026-12-15"
+ },
+ {
+  "id": "2026-12-16-blair-1",
+  "standup_date": "2026-12-16",
+  "person": "Blair",
+  "commitment": "Finish ECA email system work from Vince meeting; send back to him today",
+  "project": "ECA",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-16-blair-2",
+  "standup_date": "2026-12-16",
+  "person": "Blair",
+  "commitment": "Finish two madak.com alumni advancement pages today",
+  "project": "madak.com",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-16-blair-3",
+  "standup_date": "2026-12-16",
+  "person": "Blair",
+  "commitment": "Finish one other Madak site page today",
+  "project": "madak.com",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-16-david-1",
+  "standup_date": "2026-12-16",
+  "person": "David",
+  "commitment": "Build new Ohio State Rugby site; import content from Josh files and current site",
+  "project": "OSU Rugby",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-16-david-2",
+  "standup_date": "2026-12-16",
+  "person": "David",
+  "commitment": "Work through JMU site cleanup tasks this week",
+  "project": "JMU Rugby",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-16-david-3",
+  "standup_date": "2026-12-16",
+  "person": "David",
+  "commitment": "Handle maintenance tasks: USRF, Phinney Ridge, CAC",
+  "project": "Maintenance",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-16-david-4",
+  "standup_date": "2026-12-16",
+  "person": "David",
+  "commitment": "Write deep Webflow design-system rules/instructions while building Ohio State",
+  "project": "OSU Rugby",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
  }
 ]
