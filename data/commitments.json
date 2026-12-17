@@ -2526,8 +2526,8 @@
   "commitment": "Finish ECA email system work from Vince meeting; send back to him today",
   "project": "ECA",
   "status": "progress",
-  "evidence": "ECA Edits call held; Blair commented he'll finish after testing tomorrow; not sent to Vince (as of 7:15 pm)",
-  "checked_on": "2026-12-16"
+  "evidence": "Not sent to Vince yet; Blair still on Email Command Center 12/17 after testing",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-16-blair-2",
@@ -2535,9 +2535,9 @@
   "person": "Blair",
   "commitment": "Finish two madak.com alumni advancement pages today",
   "project": "madak.com",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-16"
+  "status": "done",
+  "evidence": "club-alumni-advancement and alumni-advancement pages live 12/16; Adam closed both",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-16-blair-3",
@@ -2545,9 +2545,9 @@
   "person": "Blair",
   "commitment": "Finish one other Madak site page today",
   "project": "madak.com",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-16"
+  "status": "done",
+  "evidence": "Third madak.com alumni task marked Done 12/16, Adam closed (assumed this page)",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-16-david-1",
@@ -2556,8 +2556,8 @@
   "commitment": "Build new Ohio State Rugby site; import content from Josh files and current site",
   "project": "OSU Rugby",
   "status": "progress",
-  "evidence": "OSU content imported, two subtasks closed; branding in progress on Webflow staging (as of 7:15 pm)",
-  "checked_on": "2026-12-16"
+  "evidence": "Content imported, 2 OSU subtasks closed 12/16; still building 12/17",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-16-david-2",
@@ -2565,9 +2565,9 @@
   "person": "David",
   "commitment": "Work through JMU site cleanup tasks this week",
   "project": "JMU Rugby",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-16"
+  "status": "missed",
+  "evidence": "No JMU tasks or mention by 12/17; weekly goal, recheck Friday",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-16-david-3",
@@ -2575,9 +2575,9 @@
   "person": "David",
   "commitment": "Handle maintenance tasks: USRF, Phinney Ridge, CAC",
   "project": "Maintenance",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm; USRF cleanup task only re-dated to tomorrow (as of 7:15 pm)",
-  "checked_on": "2026-12-16"
+  "status": "missed",
+  "evidence": "Only re-dated USRF/Gators tasks; nothing closed, still on 12/17 list",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-16-david-4",
@@ -2585,8 +2585,98 @@
   "person": "David",
   "commitment": "Write deep Webflow design-system rules/instructions while building Ohio State",
   "project": "OSU Rugby",
+  "status": "progress",
+  "evidence": "Said 12/17 he's updating brand guidelines as he builds OSU",
+  "checked_on": "2026-12-17"
+ },
+ {
+  "id": "2026-12-17-blair-1",
+  "standup_date": "2026-12-17",
+  "person": "Blair",
+  "commitment": "Ask The Part Works if staging orders were staff tests or bots",
+  "project": "The Part Works",
   "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-16"
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-17-blair-2",
+  "standup_date": "2026-12-17",
+  "person": "Blair",
+  "commitment": "Work through Innovation DuPage page requests today",
+  "project": "Innovation DuPage",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-17-blair-3",
+  "standup_date": "2026-12-17",
+  "person": "Blair",
+  "commitment": "ECA Email Command Center work following 12/16 updates",
+  "project": "ECA",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-17-blair-4",
+  "standup_date": "2026-12-17",
+  "person": "Blair",
+  "commitment": "Finish both web processes (Astro and new) by 12/18",
+  "project": "Web processes",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-17-blair-5",
+  "standup_date": "2026-12-17",
+  "person": "Blair",
+  "commitment": "Share 2027 growth strategy with Jose today",
+  "project": "madak.com",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-17-blair-6",
+  "standup_date": "2026-12-17",
+  "person": "Blair",
+  "commitment": "Review SEO/AEO findings with Jose and David on 12/18",
+  "project": "madak.com",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-17-david-1",
+  "standup_date": "2026-12-17",
+  "person": "David",
+  "commitment": "Continue Ohio State build; keep brand guidelines updated",
+  "project": "OSU Rugby",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-17-david-2",
+  "standup_date": "2026-12-17",
+  "person": "David",
+  "commitment": "Handle small miscellaneous maintenance tasks",
+  "project": "Maintenance",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
+ },
+ {
+  "id": "2026-12-17-david-3",
+  "standup_date": "2026-12-17",
+  "person": "David",
+  "commitment": "Pick up ECA site updates from Vercel comments when they arrive",
+  "project": "ECA",
+  "status": "pending",
+  "evidence": "",
+  "checked_on": ""
  }
 ]
