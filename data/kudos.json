@@ -1105,5 +1105,41 @@
   "why": "On 12/14 between 1:06 and 1:23 pm he confirmed all three Strive domains are set to expire May 22, 2027 (with a screenshot), restructured the USRF nav for Elli and pushed it live, and restored the 2025 990 that had fallen off in the transition. When Adam asked about strive.rugby at 7:00 pm he answered by 7:02, and Adam closed it on 12/15 with \"David scheduled everything to expire in May 2027, so we are good to go.\"",
   "say": "Thanks for tying off the Strive loose ends on Monday. Checking the domain expirations, getting the 990 back up and redoing the USRF nav in one go meant Adam could close the Strive cancellation without chasing anything.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-17-david-1",
+  "date": "2026-12-17",
+  "person": "David",
+  "headline": "Shipped JMU's whole cleanup as one approved publish",
+  "why": "On 12/15 he staged the new home page and nav, Gators-style schedule filters, the merch link and Elli's new contact form embed, and held them all for Adam's sign-off instead of publishing piecemeal. He folded in Elli's \"Shop Merch\" wording change, pushed everything live at 5:02 pm on 12/16, 16 minutes after Adam said go, and four JMU tasks closed that evening.",
+  "say": "Nice work batching the JMU cleanup into one staged round and pushing it live within 15 minutes of Adam's okay. Holding the pieces until the whole thing was approved saved everyone a messy week of half-published changes.",
+  "where": "Team chat"
+ },
+ {
+  "id": "2026-12-17-david-2",
+  "date": "2026-12-17",
+  "person": "David",
+  "headline": "Made USRF's episode list a single source",
+  "why": "Asked on 12/16 to add the latest \"What's Going Right?\" episode, he also turned the hand-placed episodes into one CMS collection list so they match across the home page, With You 2026 and the What's Going Right page (2:58 pm).",
+  "say": "I saw you turned the USRF episodes into a collection list instead of just adding the new one in three places. That's exactly the design-system thinking we talked about at standup, and it means the next episode is one entry, not three edits.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-17-david-3",
+  "date": "2026-12-17",
+  "person": "David",
+  "headline": "Had Ohio State's content in by day two",
+  "why": "He said at the 12/16 standup that he'd started a fresh Ohio State Rugby build the day before, importing from Josh's files and the current site. By 5:12 pm that day both the Save Pages From Current Site and Add Content to Website subtasks were closed, and branding was underway on staging.",
+  "say": "Getting all of Ohio State's content saved and imported within two days of starting over is a strong pace. Now's the time to lock in those design-system rules while it's fresh.",
+  "where": "Standup"
+ },
+ {
+  "id": "2026-12-17-david-4",
+  "date": "2026-12-17",
+  "person": "David",
+  "headline": "Left Peyton a clear done and to-do list on ECA",
+  "why": "On ECA's urgent website issues task, after walking through everything with Peyton, he handed it back on 12/16 (3:40 pm) with a list of what was done and what was left posted as comments on the staging link, and Peyton closed it a minute later.",
+  "say": "Thanks for leaving Peyton a done-and-left list right on the ECA staging link. With Vince pushing on that site, it let her close it out and update him without chasing you.",
+  "where": "Direct message"
  }
 ]
