@@ -2596,8 +2596,8 @@
   "commitment": "Ask The Part Works if staging orders were staff tests or bots",
   "project": "The Part Works",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-17-blair-2",
@@ -2605,9 +2605,9 @@
   "person": "Blair",
   "commitment": "Work through Innovation DuPage page requests today",
   "project": "Innovation DuPage",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "progress",
+  "evidence": "Form fields built; Anushka confirmed Salesforce test lead converted 6:01 pm; task open (as of 7:15 pm)",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-17-blair-3",
@@ -2615,9 +2615,9 @@
   "person": "Blair",
   "commitment": "ECA Email Command Center work following 12/16 updates",
   "project": "ECA",
-  "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "status": "progress",
+  "evidence": "Email Command Center midday report reached Vince 3:12 pm; work ongoing (as of 7:15 pm)",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-17-blair-4",
@@ -2626,8 +2626,8 @@
   "commitment": "Finish both web processes (Astro and new) by 12/18",
   "project": "Web processes",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-17-blair-5",
@@ -2636,8 +2636,8 @@
   "commitment": "Share 2027 growth strategy with Jose today",
   "project": "madak.com",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-17-blair-6",
@@ -2646,8 +2646,8 @@
   "commitment": "Review SEO/AEO findings with Jose and David on 12/18",
   "project": "madak.com",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-17-david-1",
@@ -2656,8 +2656,8 @@
   "commitment": "Continue Ohio State build; keep brand guidelines updated",
   "project": "OSU Rugby",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-17-david-2",
@@ -2666,8 +2666,8 @@
   "commitment": "Handle small miscellaneous maintenance tasks",
   "project": "Maintenance",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "Only re-dated WWU dinner and CAC spam-form tasks; nothing closed (as of 7:15 pm)",
+  "checked_on": "2026-12-17"
  },
  {
   "id": "2026-12-17-david-3",
@@ -2676,7 +2676,7 @@
   "commitment": "Pick up ECA site updates from Vercel comments when they arrive",
   "project": "ECA",
   "status": "pending",
-  "evidence": "",
-  "checked_on": ""
+  "evidence": "Peyton passed ECA Links & Photos task to David 6:52 pm; not started (as of 7:15 pm)",
+  "checked_on": "2026-12-17"
  }
 ]
