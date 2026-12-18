@@ -430,5 +430,68 @@
   "detail": "On 12/10 David said he'd like more casual design collaboration, like trading ideas on a section that's not working, and your own next step was to share your design work with him more often. You also noted you run many Claude sessions in parallel while he works single-focus and detail-first, which is exactly the eye your fast work benefits from. His signing tool is already featured on Claude's Explore page.",
   "try": "Next week, send David one section you're unsure about (Ultra Natural or the madak.com service templates) and ask for 15 minutes of blunt notes. Offer the same for whatever he's designing.",
   "source": "Ed Catmull, Creativity, Inc.: Pixar's Braintrust gives candid peer notes on work in progress, and the creator decides what to do with them."
+ },
+ {
+  "id": "2026-12-14-1",
+  "week_of": "2026-12-14",
+  "category": "Leadership",
+  "title": "Decide what's finished before you fly on the 23rd",
+  "detail": "Next week has three working days (12/21 to 12/23), and you're out all of 12/28. By the evening of 12/17, four of your six standup commitments that day were still pending, including both web processes \"by tomorrow\". Those two Define tasks have been open since 11/1, and overnight they rolled to 12/18 along with most of your other open tasks, among them \"Madak brand: lock it in by Thanksgiving\". If you don't decide what's finished, the holidays will decide for you, and David and Jose come back in January to a list that doesn't say what's real.",
+  "try": "On Monday 12/21, post three short lists in team chat: up to three things that will be done by 12/23, what David can decide without you while you're out, and what moves to January with a real January date. Re-date those January tasks in Asana the same day so they stop rolling.",
+  "source": "Basecamp, Shape Up: fix the time and let the scope flex, so the work ships inside the time you set aside for it."
+ },
+ {
+  "id": "2026-12-14-2",
+  "week_of": "2026-12-14",
+  "category": "Launches",
+  "title": "Point madak.com at the new site before the growth plan starts",
+  "detail": "On 12/17 Jose's ChatGPT and Claude check told him to give each service its own page. You said those pages have been live for about two months and wondered whether the AI was crawling old content. The madak-website project guide still says madak.com's DNS serves the old Webflow site, and the Vercel site is noindexed until it points there. If that's still true, search engines and AI tools have never seen the new service pages, the alumni pages that went live 12/16, or anything the January growth plan builds on.",
+  "try": "In today's SEO/AEO review with Jose and David, open www.madak.com and confirm which site it serves. If it's still Webflow, agree a cutover date with Adam (12/22, or the first week of January since you're out 12/28), redeploy once after DNS moves so indexing turns on, and have David and Jose with you for the switch so it's their launch too.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-14-3",
+  "week_of": "2026-12-14",
+  "category": "Leadership",
+  "title": "Give Jose his January in writing",
+  "detail": "Jose's first build standup was 12/16, the day you gave him his new title. In two days he took on the madak-email skill, an AI-visibility dashboard, more Agency OS ideas and a gamified task view, and Adam's 12/18 plan also puts Connection Helix's organic content and paid ads on him. Your steer on 12/16 was clear and well received (skills over standalone artifacts, don't rebuild what Asana already does; he said it gave him a good sense of what to build). He'll do more of that kind of filtering if he knows what January is for.",
+  "try": "Before 12/23, send Jose a short note with the two outcomes that matter most in January (for example, madak-email in use by every strategist, and an AI-visibility baseline for madak.com that feeds the growth plan), one thing to stop or park, and who reviews his work while you're out. Leave how he gets there to him.",
+  "source": "Daniel Pink, Drive: people do their best work with autonomy over how they work, a path to mastery, and a clear purpose for what it's for."
+ },
+ {
+  "id": "2026-12-14-4",
+  "week_of": "2026-12-14",
+  "category": "Process",
+  "title": "Vet the design-system rules before anyone prompts against them",
+  "detail": "On 12/16 the Gators homepage had off-brand output (\"The Full Plan\" eyebrow, fading borders, an \"Invest Now\" image banner), and David said he'd built it quickly for speed. You also said the Florida skills and instructions were ones you generated with Webflow as a starting point, the same as for \"a lot of the active clients\", and never went through. Adam raised the same Gators issue on 12/18. Unreviewed rules look official, so Claude follows them and the team trusts the result.",
+  "try": "Before 12/23, spend 30 minutes with David on the Ohio State rules he's writing and agree on a short checklist (eyebrows, buttons, capitalization, bold, borders). Then mark the other generated instruction sets \"draft, not reviewed\" (or remove them), and plan the JMU and Western updates from the Ohio State version in January.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-14-5",
+  "week_of": "2026-12-14",
+  "category": "Tools",
+  "title": "Make madak-email the only email skill strategists see",
+  "detail": "On 12/17 Jose said madak-email worked for four emails on 12/16 once he'd fixed rules for old or mismatched emails. You found two other email skills installed and held off removing the old one org-wide in case a strategist still uses it. While several skills describe the same job, Claude can pick the wrong one and nobody can tell why an email came out off-brand.",
+  "try": "Give Jose and David until 12/22 to pressure-test madak-email on one CAC and one Madison Design Build email. If it holds up, provision it for everyone and turn off madak-email-builder in Claude's organization skill settings (owners of Team and Enterprise plans can manage org skills there), and tell strategists in team chat the same day. Ask Jose whether the client skills like usrf-email-builder should stay or move into madak-email.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-14-6",
+  "week_of": "2026-12-14",
+  "category": "Culture",
+  "title": "Give Jamie's work a proper send-off before you leave",
+  "detail": "You handled the 12/14 conversation about Jamie's role ending well: you thanked her specifically, offered references and connected on LinkedIn. She's now off standups, and you said you'd go through her finished brand logo pages \"over the coming week\". By 12/15 that commitment was still waiting, and four pages are left. She also holds context nobody else has: Safe Traces, and a Drive migration with a 700 GB monthly cap where two folders took about 200 GB in one morning. Your time overlapping with her ends 12/23.",
+  "try": "On Monday 12/21, show three of her brand pages at the team meeting and name what she did on each. By 12/22, comment on two of them in Asana, and ask her for the Loom on Drive migration status and Safe Traces you asked for on 12/14, so nothing lands on you without context in January.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-14-7",
+  "week_of": "2026-12-14",
+  "category": "Leadership",
+  "title": "Save each Claude session as you close it",
+  "detail": "On 12/16 you said saving sessions is the biggest Agency OS hurdle and that you sometimes go back at the end of the week to save about 20 sessions (\"I'm preaching to myself\"). On 12/14 the team asked Claude where Peyton had left things and got only nine overdue Asana tasks, because nothing had been saved on Friday. The strategists will save sessions when they see you doing it, and your week out makes it matter more.",
+  "try": "For the three days next week, run wrap_up every time you close a client session, before you open the next one. On 12/23, ask Claude \"where did Blair leave ECA and Part Works?\" and check the answer is good enough for David to pick up while you're away.",
+  "source": "James Clear, Atomic Habits: habit stacking, tying a new habit to something you already do (\"after I close a session, I save it\") so the cue is built in."
  }
 ]
