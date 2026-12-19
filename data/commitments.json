@@ -2678,5 +2678,95 @@
   "status": "pending",
   "evidence": "Links & Photos re-dated to 12/18; no work logged yet",
   "checked_on": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-blair-1",
+  "standup_date": "2026-12-18",
+  "person": "Blair",
+  "commitment": "Wrap up Innovation DuPage page requests; one item waiting on client",
+  "project": "Innovation DuPage",
+  "status": "waiting",
+  "evidence": "Client donate-page mockup posted by Elli 7:02 pm; Requests task still open (as of 7:15 pm)",
+  "checked_on": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-blair-2",
+  "standup_date": "2026-12-18",
+  "person": "Blair",
+  "commitment": "Finalize new web processes so they're ready Monday",
+  "project": "Web processes",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-blair-3",
+  "standup_date": "2026-12-18",
+  "person": "Blair",
+  "commitment": "Add Clutch link to madak.com footer today",
+  "project": "madak.com",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-blair-4",
+  "standup_date": "2026-12-18",
+  "person": "Blair",
+  "commitment": "Update Madak LinkedIn profile today",
+  "project": "madak.com",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-blair-5",
+  "standup_date": "2026-12-18",
+  "person": "Blair",
+  "commitment": "Upgrade Supabase plan after the meeting",
+  "project": "Madak internal",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-david-1",
+  "standup_date": "2026-12-18",
+  "person": "David",
+  "commitment": "Continue Ohio State site fine-tuning (men-only CMS cleanup)",
+  "project": "OSU Rugby",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-david-2",
+  "standup_date": "2026-12-18",
+  "person": "David",
+  "commitment": "Develop Gators 1969 Society page",
+  "project": "Florida Gators",
+  "status": "pending",
+  "evidence": "No Asana activity by 7:15 pm",
+  "checked_on": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-david-3",
+  "standup_date": "2026-12-18",
+  "person": "David",
+  "commitment": "Fix Camano Memberstack/Webflow CMS sync; hand to Blair EOD if stuck",
+  "project": "Camano Island Chamber",
+  "status": "done",
+  "evidence": "Memberstack sync, Make Errors and plan tasks closed by Peyton 3:20–3:27 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-david-4",
+  "standup_date": "2026-12-18",
+  "person": "David",
+  "commitment": "Finish remaining small ECA site updates",
+  "project": "ECA",
+  "status": "handoff",
+  "evidence": "Pushed ECA site live, handed Links & Photos to Peyton 5:58 pm (as of 7:15 pm)",
+  "checked_on": "2026-12-18"
  }
 ]
