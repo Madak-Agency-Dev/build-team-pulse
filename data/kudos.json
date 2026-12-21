@@ -1159,5 +1159,41 @@
   "why": "Publishing the Process Summary across CAC's Markets pages and Trucking on its 12/16 due date (6:01 pm), he also removed a duplicate 'See our full process' button that linked nowhere and the hidden old Timeline section, then checked small screens, heading styles and badge contrast before handing it to Peyton.",
   "say": "On the CAC process sections you didn't just publish, you took out the dead button and the old hidden timeline nobody asked about. That's the kind of tidying that keeps a site from slowly getting messy.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-21-david-1",
+  "date": "2026-12-21",
+  "person": "David",
+  "headline": "Settled SCAF's Singapore traffic question with real numbers",
+  "why": "Elli asked him on 12/15 to look into Singapore traffic. On 12/16 (5:27 pm) he showed it was bots: 158 Singapore users over 4 weeks, all first-time, about 1 second on site and 3% engagement, against 622 US users at 44 seconds and 46%. He also wrote the exact line for Elli to send Kirsti, and she closed it 12/18.",
+  "say": "Your Singapore answer for SCAF was exactly right. You showed the numbers, then wrote Elli the line to send Kirsti, so she could close it without coming back to you.",
+  "where": "Team chat"
+ },
+ {
+  "id": "2026-12-21-david-2",
+  "date": "2026-12-21",
+  "person": "David",
+  "headline": "Spotted Gators form code on JMU's member page",
+  "why": "Fixing JMU's Become a Member page on 12/18 (12:01 pm), he rerouted the nav button to Bloomerang. Then he noticed the form code said Florida Gators, went back through site backups about a month to show it had likely been wrong all along, and asked Elli for the correct Bloomerang code. Elli closed the task that evening.",
+  "say": "Good catch on the JMU member form. Plenty of people would have fixed the button and moved on. You went back through the backups to find out how long the Gators form had been live there.",
+  "where": "Standup"
+ },
+ {
+  "id": "2026-12-21-david-3",
+  "date": "2026-12-21",
+  "person": "David",
+  "headline": "Fixed the Camano Memberstack sync without handing it off",
+  "why": "At Friday's 12/18 build team call he called the Camano Memberstack-to-Webflow sync a rat's nest, and Blair offered to take it Monday if he got stuck. By 3:20 to 3:27 pm that day Peyton had closed all three Camano tasks: the member.updated sync, Make Errors, and the plan and Mailchimp questions.",
+  "say": "Thanks for sticking with the Camano Memberstack sync on Friday. I know Make isn't your favorite, and getting it done that day kept it off my Monday.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-21-jamie-1",
+  "date": "2026-12-21",
+  "person": "Jamie",
+  "headline": "Checked the card format before reworking Madison's layout",
+  "why": "When Peyton asked on 12/16 (4:13 pm) to make Madison Design Build's Google review card business-card size, Jamie asked within the hour whether they wanted it horizontal or vertical and warned that horizontal would need a layout change. The reworked horizontal card was in the folder by 9:35 am on 12/17, and Peyton closed it 12/18.",
+  "say": "Nice work on the Madison review card. You asked which way it should run before redesigning it, then had the horizontal version ready first thing the next morning. That saved a round.",
+  "where": "Direct message"
  }
 ]
