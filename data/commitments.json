@@ -2685,9 +2685,9 @@
   "person": "Blair",
   "commitment": "Wrap up Innovation DuPage page requests; one item waiting on client",
   "project": "Innovation DuPage",
-  "status": "waiting",
-  "evidence": "Client donate-page mockup posted by Elli 7:02 pm; Requests task still open (as of 7:15 pm)",
-  "checked_on": "2026-12-18"
+  "status": "progress",
+  "evidence": "Blair 12/18: rest nearly done, calendar left for 12/21; Requests task open",
+  "checked_on": "2026-12-21"
  },
  {
   "id": "2026-12-18-blair-2",
@@ -2695,9 +2695,9 @@
   "person": "Blair",
   "commitment": "Finalize new web processes so they're ready Monday",
   "project": "Web processes",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-18"
+  "status": "missed",
+  "evidence": "Both web process tasks only re-dated to 12/21; no other activity",
+  "checked_on": "2026-12-21"
  },
  {
   "id": "2026-12-18-blair-3",
@@ -2705,9 +2705,9 @@
   "person": "Blair",
   "commitment": "Add Clutch link to madak.com footer today",
   "project": "madak.com",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-18"
+  "status": "missed",
+  "evidence": "Clutch footer task re-dated to 12/22, still open",
+  "checked_on": "2026-12-21"
  },
  {
   "id": "2026-12-18-blair-4",
@@ -2715,9 +2715,9 @@
   "person": "Blair",
   "commitment": "Update Madak LinkedIn profile today",
   "project": "madak.com",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-18"
+  "status": "missed",
+  "evidence": "No Asana or email sign of LinkedIn update; unverified, no transcript",
+  "checked_on": "2026-12-21"
  },
  {
   "id": "2026-12-18-blair-5",
@@ -2725,9 +2725,9 @@
   "person": "Blair",
   "commitment": "Upgrade Supabase plan after the meeting",
   "project": "Madak internal",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-18"
+  "status": "missed",
+  "evidence": "No Supabase receipt email or Asana sign since 12/18; unverified",
+  "checked_on": "2026-12-21"
  },
  {
   "id": "2026-12-18-david-1",
@@ -2735,9 +2735,9 @@
   "person": "David",
   "commitment": "Continue Ohio State site fine-tuning (men-only CMS cleanup)",
   "project": "OSU Rugby",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-18"
+  "status": "missed",
+  "evidence": "OSU Development task only re-dated (12/18, 12/21); no work logged",
+  "checked_on": "2026-12-21"
  },
  {
   "id": "2026-12-18-david-2",
@@ -2745,9 +2745,9 @@
   "person": "David",
   "commitment": "Develop Gators 1969 Society page",
   "project": "Florida Gators",
-  "status": "pending",
-  "evidence": "No Asana activity by 7:15 pm",
-  "checked_on": "2026-12-18"
+  "status": "waiting",
+  "evidence": "Elli moved 1969 page to Peyton 12/18 to give David redesign direction",
+  "checked_on": "2026-12-21"
  },
  {
   "id": "2026-12-18-david-3",
@@ -2756,8 +2756,8 @@
   "commitment": "Fix Camano Memberstack/Webflow CMS sync; hand to Blair EOD if stuck",
   "project": "Camano Island Chamber",
   "status": "done",
-  "evidence": "Memberstack sync, Make Errors and plan tasks closed by Peyton 3:20–3:27 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-18"
+  "evidence": "Memberstack sync, Make Errors and plan tasks closed 12/18 3:20–3:27 pm",
+  "checked_on": "2026-12-21"
  },
  {
   "id": "2026-12-18-david-4",
@@ -2766,7 +2766,7 @@
   "commitment": "Finish remaining small ECA site updates",
   "project": "ECA",
   "status": "handoff",
-  "evidence": "Pushed ECA site live, handed Links & Photos to Peyton 5:58 pm (as of 7:15 pm)",
-  "checked_on": "2026-12-18"
+  "evidence": "ECA site live; Links & Photos with Peyton since 12/18 5:58 pm",
+  "checked_on": "2026-12-21"
  }
 ]
