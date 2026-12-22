@@ -1195,5 +1195,41 @@
   "why": "When Peyton asked on 12/16 (4:13 pm) to make Madison Design Build's Google review card business-card size, Jamie asked within the hour whether they wanted it horizontal or vertical and warned that horizontal would need a layout change. The reworked horizontal card was in the folder by 9:35 am on 12/17, and Peyton closed it 12/18.",
   "say": "Nice work on the Madison review card. You asked which way it should run before redesigning it, then had the horizontal version ready first thing the next morning. That saved a round.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-22-david-1",
+  "date": "2026-12-22",
+  "person": "David",
+  "headline": "Made ECA's Team page update itself from Sanity",
+  "why": "On 12/21 Peyton flagged at 1:20 pm that her published headshots weren't showing. By 1:33 pm he'd found the page was still reading from the site's code, switched it to Sanity, and told her anything she publishes now shows within about a minute.",
+  "say": "The ECA Team page fix was the right kind of fix. You didn't just swap the photos, you made it so Peyton never has to ask again.",
+  "where": "Team chat"
+ },
+ {
+  "id": "2026-12-22-david-2",
+  "date": "2026-12-22",
+  "person": "David",
+  "headline": "Found and fixed Meyer's empty-events bug in 12 minutes",
+  "why": "Adam assigned the Meyer Art Center home page events task at 2:59 pm on 12/21. At 3:11 pm David had it live: the backup script stopped when the Meyer/Mobile list was empty, so he fixed it and set the order (Meyer and Mobile, then classes, then community events, up to 3 cards). Adam closed it that afternoon.",
+  "say": "Twelve minutes on the Meyer events fix, and you explained the fallback order so Adam knew exactly what he'd see. That's the kind of reply that keeps Adam confident in the site.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-22-jamie-1",
+  "date": "2026-12-22",
+  "person": "Jamie",
+  "headline": "Handled Jill Potter's Hall of Fame update with care",
+  "why": "On the morning of 12/21 (10:44 am) she updated Jill Potter's photo on the USRF Hall of Fame and replied to Adam with a short, kind note to the family before the link. Adam closed it with a thank-you.",
+  "say": "I saw how you handled the Jill Potter update for USRF. Getting it done first thing and saying something kind to Adam was exactly right.",
+  "where": "Direct message"
+ },
+ {
+  "id": "2026-12-22-jamie-2",
+  "date": "2026-12-22",
+  "person": "Jamie",
+  "headline": "Turned two Monday image requests in under an hour",
+  "why": "On 12/21 Kolya's roster image for Jake Whitehurst came in at 11:47 am and was in the folder by 12:16 pm. Peyton's ECA grey-background photo edits came in at 12:31 pm and both were delivered by 1:17 pm. Both were closed the same day.",
+  "say": "Kolya and Peyton both got their images back within the hour on Monday. That fast turnaround keeps the strategists moving, so thank you.",
+  "where": "Team chat"
  }
 ]
