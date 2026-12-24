@@ -1258,5 +1258,23 @@
   "why": "Peyton sent the Gators Rugby alumni weekend email header at 12:26 pm on 12/22, saying she hated her draft. Jamie had a new graphic in the folder by 3:06 pm, and Peyton closed it with \"Way better, thank you!\"",
   "say": "Peyton was stuck on that Gators alumni weekend header, and you turned it around in under three hours. \"Way better\" from Peyton is high praise.",
   "where": "Team chat"
+ },
+ {
+  "id": "2026-12-24-david-1",
+  "date": "2026-12-24",
+  "person": "David",
+  "headline": "Built ECA's repeating events a week early, in about an hour",
+  "why": "Peyton assigned the Sanity recurring-events field for ECA at 12:12 pm on 12/23, due 12/30. By 1:17 pm David had added the repeat setting in the CMS and had the series showing on the live Full Calendar view, and Peyton closed it three minutes later.",
+  "say": "The ECA repeating-events field was due next week and you had it live on the calendar an hour after Peyton sent it. That one change saves her a new entry for every weekly training, so it pays back every week.",
+  "where": "Team chat"
+ },
+ {
+  "id": "2026-12-24-david-2",
+  "date": "2026-12-24",
+  "person": "David",
+  "headline": "Showed Kolya Seattle's board was already editable in the CMS",
+  "why": "On 12/21 (2:05 pm) Kolya asked him to rebuild Seattle Rugby's board section as a CMS collection so anyone could update it. Fifteen minutes later he had made the updates and told her it was already a collection (CMS → Board Members), so no dev work was needed; she closed it out 12/23.",
+  "say": "Nice catch on Seattle's board section. Checking first instead of rebuilding something that already worked saved a dev job, and pointing Kolya to Board Members means she can handle the next change herself.",
+  "where": "Direct message"
  }
 ]
