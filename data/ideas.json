@@ -493,5 +493,68 @@
   "detail": "On 12/16 you said saving sessions is the biggest Agency OS hurdle and that you sometimes go back at the end of the week to save about 20 sessions (\"I'm preaching to myself\"). On 12/14 the team asked Claude where Peyton had left things and got only nine overdue Asana tasks, because nothing had been saved on Friday. The strategists will save sessions when they see you doing it, and your week out makes it matter more.",
   "try": "For the three days next week, run wrap_up every time you close a client session, before you open the next one. On 12/23, ask Claude \"where did Blair leave ECA and Part Works?\" and check the answer is good enough for David to pick up while you're away.",
   "source": "James Clear, Atomic Habits: habit stacking, tying a new habit to something you already do (\"after I close a session, I save it\") so the cue is built in."
+ },
+ {
+  "id": "2026-12-21-1",
+  "week_of": "2026-12-21",
+  "category": "Leadership",
+  "title": "Let stuck tasks look stuck",
+  "detail": "Something running as you re-dates overdue tasks to today at about 11:05 pm ET every night. Brand/Logo Landing Pages for Clients, open since 11/11, was re-dated on 12/22, 12/23, 12/24 and 12/25, so it never shows as late. On 12/21 you told Adam \"it's all with me\". You did good cleanup on 12/23 (3:45 pm), moving both web process tasks and Zapier Connections to real January dates. Four tasks are still rolling, though, including Adam's quick analytics@ question from 12/24.",
+  "try": "On 1/4, find the rule or Zap behind the nightly re-date. Change it so overdue tasks stay red and get a \"rolled\" tag (Asana rules have a \"Task is overdue\" trigger). Then give each of the four rolling tasks a real date or close it. Answer analytics@ in one line the same morning.",
+  "source": "Greg McKeown, Essentialism: if you don't prioritize your life, someone else will; the same goes for a task list."
+ },
+ {
+  "id": "2026-12-21-2",
+  "week_of": "2026-12-21",
+  "category": "Leadership",
+  "title": "Hand David the standup while you're out",
+  "detail": "On 12/21 you said this week was for check-ins rather than going through tasks. That was reasonable, but no standups were recorded on 12/22 or 12/23, and the only commitment logged all week was your Skydive canvas test, which went unverified. The 12/28 to 12/30 standups are still on the calendar: you declined them, and David and Jose accepted. David told you on 12/21 he doesn't expect anything to come up, which makes it a low-risk week for him to lead.",
+  "try": "Before Monday, send David one line: he runs the 12/28 to 12/30 standups in the usual 1 to 3 commitments format and posts a three-line recap in team chat after each. On 1/4, open standup by asking him what landed while you were away, before anyone gives new commitments.",
+  "source": "L. David Marquet, Turn the Ship Around!: give control rather than take it, so people closest to the work make the decisions and own the outcome."
+ },
+ {
+  "id": "2026-12-21-3",
+  "week_of": "2026-12-21",
+  "category": "Culture",
+  "title": "Get your thanks into Jamie's send-off on 12/28",
+  "detail": "Adam set up \"Thank you Josh, Jamie & Kolya!!!\" for Monday 12/28 at 12:30 pm. You declined because you're out. This week Jamie rewrote Jill Potter's Hall of Fame update with a kind note to the family (12/21) and rescued Peyton's Gators alumni email header the same afternoon (12/22, \"Way better, thank you!\"). Adam credited her brand-page template at the 12/21 meeting, but your only words about it were that it's all with you now. The person who led her web design learning shouldn't be absent from her goodbye.",
+  "try": "By Sunday, send Adam a 60-second voice memo or a short note to read on the call. Name two specific things Jamie did (the brand-page template and the Gators header are enough), add one line each for Josh and Kolya, and say you'll send her the live Gators brand page when it ships.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-21-4",
+  "week_of": "2026-12-21",
+  "category": "Launches",
+  "title": "Open Run As One with December's launches",
+  "detail": "December launched more than it felt like it did. On 12/22 David pushed Ride the Tide's About page live after Julia had disliked it for years and sent a nine-point list. ECA's brand partner pages relaunched, and David built ECA's recurring events a week early on 12/23. Ohio State staging was about 80% done on 12/21. The Gators brand page (Jamie's template, which Adam wants as the default on every site) is the one piece still unpublished. Adam's \"Madak 2027: Run As One\" on 1/6 is the first time the whole team is together.",
+  "try": "Ask Adam for five minutes at the start of Run As One. Publish the Gators brand page by end of day 1/5 so you can show it live and credit Jamie. Give David the floor to show Ride the Tide's About page and the ECA calendar in his own words.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-21-5",
+  "week_of": "2026-12-21",
+  "category": "Feedback",
+  "title": "Turn each design review into a rule Claude keeps",
+  "detail": "On 12/21 you asked Jose to send you client-facing work for design review. He said he \"really hates\" design now and will send everything. The same day you set a 99.9% target for on-brand decks without manual fixes, and Jose mentioned an Ohio email that went out not matching the unfinished site. If every client-facing piece from Jose, David's builds and Adam's decks all wait on your eye, you become the October review bottleneck again, at a bigger scale.",
+  "try": "On 1/4, agree on a simple deal with Jose: one Asana approval task per piece, and you answer within one working day with keep, change or kill. Every note you give that would apply to the next client goes into the shared design-system skill the same day, so the same correction is never needed twice.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-21-6",
+  "week_of": "2026-12-21",
+  "category": "Meetings",
+  "title": "Hold the growth strategy meeting on 1/5 as a decision meeting",
+  "detail": "The growth strategy conversation with David has been on your reminders since 10/23. On 12/17 you planned to share the 2027 strategy with Jose that day. The meeting was set for 12/21, then 12/23, and on 12/23 it moved to 1/5 at 12:15 pm. That's the same day as your Q3/Q4 review with Adam and the day before Run As One, so whatever it decides goes straight into both.",
+  "try": "On Monday 1/4, send David and Jose a one-page pre-read: traffic and ranking goals, whether madak.com is on the new site yet, an AI-visibility baseline, and the three decisions you need. End 1/5 with an owner and a date for each decision, and don't move it a fourth time.",
+  "source": "Patrick Lencioni, Death by Meeting: give strategic topics their own dedicated meeting instead of squeezing them into tactical ones, and come prepared to decide."
+ },
+ {
+  "id": "2026-12-21-7",
+  "week_of": "2026-12-21",
+  "category": "Tools",
+  "title": "Run a fair Skydive trial with David before it becomes the plan",
+  "detail": "After about five hours with OpenAI's Skydive voice control on 12/18, you said it \"completely changed\" how you see the new year, with whole days spent talking to your computer. David hadn't tried it yet because using your session would kick you out, and Jose only used the free hour on a personal machine. Your result came from one person's tasks on one site (Innovation DuPage). Before the team's 2027 way of working rests on it, it should hold up for David's detail-first style too.",
+  "try": "In the week of 1/4, have David try two real tasks on his own sign-in: one Webflow CMS change like the DuPage move and one design exploration. He does each once with Skydive and once his usual way with Claude, timing both and counting fixes. He shares the results at the 1/8 Build Team meeting. Confirm whose account it runs under before it touches client Webflow sites.",
+  "source": ""
  }
 ]
