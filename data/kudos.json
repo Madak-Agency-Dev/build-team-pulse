@@ -1276,5 +1276,14 @@
   "why": "On 12/21 (2:05 pm) Kolya asked him to rebuild Seattle Rugby's board section as a CMS collection so anyone could update it. Fifteen minutes later he had made the updates and told her it was already a collection (CMS → Board Members), so no dev work was needed; she closed it out 12/23.",
   "say": "Nice catch on Seattle's board section. Checking first instead of rebuilding something that already worked saved a dev job, and pointing Kolya to Board Members means she can handle the next change herself.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-25-david-1",
+  "date": "2026-12-25",
+  "person": "David",
+  "headline": "Undid Peyton's Wood-Mode photo swap in 21 minutes, no fuss",
+  "why": "He swapped the ECA Wood-Mode brand partner images for Peyton on 12/22. At 4:54 pm on 12/23 she apologized and asked for the old photo back; by 5:15 pm he'd changed it back, sent her the live link with a \"No worries haha\", and she closed it with a thank-you.",
+  "say": "Peyton asked you to undo the Wood-Mode photo you'd just changed, and you had it back in twenty minutes with a \"no worries.\" Being that easy to work with when someone changes their mind is a big part of why the strategists like handing you things.",
+  "where": "Direct message"
  }
 ]
