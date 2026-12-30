@@ -1303,5 +1303,23 @@
   "why": "Adam asked on Sunday 12/27 whether HubSpot's Agent First grader mattered before the team spent time on it. David answered on 12/28 (1:23 pm): Madak scored 75/100, here are the useful ideas (buyer-search pages, service area and hours), and don't add a chatbot just to raise the score. Adam thanked him and closed it.",
   "say": "I liked how you handled Adam's Agent First question. You pulled the useful ideas out and told him straight not to chase the score. That kind of judgment saves us from busywork.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-30-david-1",
+  "date": "2026-12-30",
+  "person": "David",
+  "headline": "Launched the Gators Hall of Fame forms in one afternoon",
+  "why": "Peyton handed him the Hall of Fame form at 10:31 am on 12/29. By 1:36 pm he'd laid out two clear options; she picked Bloomerang plus an upload form, and by 4:19 pm both were live with uploads saving to a Google Drive folder automatically, a test nomination for her to check, and hello@gatorsrugby.com added to the submissions and Drive. Peyton closed it at 4:45 pm.",
+  "say": "The Gators Hall of Fame forms went from question to live in one afternoon. Giving Peyton two options she could actually choose between, then wiring the uploads into Drive so the client never needs a Webflow login, made it easy for her.",
+  "where": "Team chat"
+ },
+ {
+  "id": "2026-12-30-david-2",
+  "date": "2026-12-30",
+  "person": "David",
+  "headline": "Flagged the file-privacy trade-off before anyone asked",
+  "why": "When he launched the Hall of Fame forms on 12/29, he told Peyton and Adam up front that he'd turned off Webflow's login requirement for uploaded files, and that this also makes Alumni Memories uploads openable by anyone with a direct link. He also asked who should get the emails and whether to share the Drive folder with Ken and Norm instead of guessing.",
+  "say": "Thanks for calling out the Webflow file-access change on the Gators forms instead of just flipping it. Telling people what a fix touches beyond the task, like the Alumni Memories uploads, is exactly the habit I want on every launch.",
+  "where": "Direct message"
  }
 ]
