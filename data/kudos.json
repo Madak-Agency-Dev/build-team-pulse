@@ -1321,5 +1321,23 @@
   "why": "When he launched the Hall of Fame forms on 12/29, he told Peyton and Adam up front that he'd turned off Webflow's login requirement for uploaded files, and that this also makes Alumni Memories uploads openable by anyone with a direct link. He also asked who should get the emails and whether to share the Drive folder with Ken and Norm instead of guessing.",
   "say": "Thanks for calling out the Webflow file-access change on the Gators forms instead of just flipping it. Telling people what a fix touches beyond the task, like the Alumni Memories uploads, is exactly the habit I want on every launch.",
   "where": "Direct message"
+ },
+ {
+  "id": "2026-12-31-david-1",
+  "date": "2026-12-31",
+  "person": "David",
+  "headline": "Got USRF a working email signup when Neon wouldn't embed",
+  "why": "On 12/21 he tested Neon's form on the USRF homepage, found Neon blocks embedding, and gave Adam and Elli two options. Elli picked the Webflow form at 3:11 pm on 12/22, and by 7:38 pm it was live in the Good News section, sending each signup through Zapier into Neon and the \"Good News!\" list, tested live. Elli closed it 12/30.",
+  "say": "Nice work on the USRF signup. Neon wouldn't embed, so you tested it, gave Elli two real options, and had the Webflow version live and tested the same evening she chose. Adam wanted USRF to get more signups, and now the form is right on the page.",
+  "where": "Team chat"
+ },
+ {
+  "id": "2026-12-31-david-2",
+  "date": "2026-12-31",
+  "person": "David",
+  "headline": "Wrote Elli two ready-to-send notes for Julia",
+  "why": "Elli asked at 4:26 pm on 12/28 what to tell Julia about verifying Ride the Tide with ChatGPT. By 5:08 pm he'd written two messages Elli could paste as-is: one if Madak adds the code, and a step-by-step one if Julia does it herself, with a warning that publishing also pushes any unfinished edits live. Elli closed it 12/30.",
+  "say": "I liked your answer on Julia's ChatGPT verification. Writing both versions so Elli could just pick one and send it, and warning Julia that publishing pushes other edits live, saved everyone a back-and-forth.",
+  "where": "Direct message"
  }
 ]
