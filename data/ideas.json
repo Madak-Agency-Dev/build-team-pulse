@@ -556,5 +556,68 @@
   "detail": "After about five hours with OpenAI's Skydive voice control on 12/18, you said it \"completely changed\" how you see the new year, with whole days spent talking to your computer. David hadn't tried it yet because using your session would kick you out, and Jose only used the free hour on a personal machine. Your result came from one person's tasks on one site (Innovation DuPage). Before the team's 2027 way of working rests on it, it should hold up for David's detail-first style too.",
   "try": "In the week of 1/4, have David try two real tasks on his own sign-in: one Webflow CMS change like the DuPage move and one design exploration. He does each once with Skydive and once his usual way with Claude, timing both and counting fixes. He shares the results at the 1/8 Build Team meeting. Confirm whose account it runs under before it touches client Webflow sites.",
   "source": ""
+ },
+ {
+  "id": "2026-12-28-1",
+  "week_of": "2026-12-28",
+  "category": "Leadership",
+  "title": "Walk into the 1/5 review with your own scorecard",
+  "detail": "Your missed commitments have climbed each month: 3 of 38 in October, 9 of 41 in November, 10 of 31 in December. On 12/18 alone, four of five same-day promises slipped: the web processes, the Clutch footer, LinkedIn and the Supabase upgrade. David went the other way, from 10 missed in October to 3 in December. Your Q3/Q4 review with Adam is 1/5 at 5:30 pm, and it lands better if you name the pattern before he does.",
+  "try": "Before 1/5, write half a page: the three monthly numbers, the pattern you see (same-day internal madak.com promises slip when client work lands), and one Q1 rule, such as at most two commitments a day with one being client work. Open the review by asking Adam what he'd add to it.",
+  "source": "Kim Scott, Radical Candor: a leader should ask for criticism before giving it, and show they can take it."
+ },
+ {
+  "id": "2026-12-28-2",
+  "week_of": "2026-12-28",
+  "category": "Leadership",
+  "title": "Protect the day you fly back",
+  "detail": "On 12/28 you told Adam you fly back on 1/4 and are out that day. Your calendar still shows the 1/4 GSC check-in and standup accepted and the weekly team meeting unanswered. Then 1/5 stacks standup, the growth strategy meeting and your review with Adam, the day before Run As One. Holiday week also held a 2 hour 40 minute Trackable Life session (12/28) and a client design review (12/29) where you promised Frank's team a revised design \"probably tomorrow morning\". There's no sign of it in sent email or Asana.",
+  "try": "By Sunday, decline whatever you won't attend on 1/4, block the morning of 1/5 to prepare for the growth meeting and the review, and send Frank's team one line with a real date for the revised design.",
+  "source": "Cal Newport, Slow Productivity: do fewer things at once, so each gets your full attention and is done well."
+ },
+ {
+  "id": "2026-12-28-3",
+  "week_of": "2026-12-28",
+  "category": "Launches",
+  "title": "Agree with Adam what ships for Run As One",
+  "detail": "On 12/30 Adam assigned you five tasks while you were away, each due that same day: the Ask Madak AI chat, the new Digital Impact page, Run As One book pages on madak.com and adamlejeunekopp.com, and the book nav link. The nightly re-date (about 11:05 pm ET) rolled all five to 12/31 and then to 1/1, so to Adam they look on track for today. It did the same to Brand/Logo Landing Pages every night from 12/26 to 1/1. Run As One is 1/6, and Adam will likely want at least the book page live by then.",
+  "try": "On your first morning back, reply to Adam on the five tasks: the one that must be live for 1/6 (probably madak.com/run-as-one), and a real date for each of the rest. If the nightly re-date is still running, turn it off the same morning.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-28-4",
+  "week_of": "2026-12-28",
+  "category": "Tools",
+  "title": "Build one Ask chat, not three",
+  "detail": "Three of Adam's 12/30 tasks are the same feature: an Ask Madak chat on madak.com and an Ask the Book chat on both madak.com/run-as-one and adamlejeunekopp.com/book. Built separately, that's three prompts, three sets of rate limits and three things to maintain. Your 10/20 reminder to bring David into the code-stack sites is also still open.",
+  "try": "Build the chat once: one Vercel API route using the Vercel AI SDK's Anthropic provider, which takes a knowledge source and a system prompt, plus a small front-end component. Ship it on madak.com first, then pair with David while he adds it to adamlejeunekopp.com as his first code-stack task.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-28-5",
+  "week_of": "2026-12-28",
+  "category": "Feedback",
+  "title": "Make David's \"what else this touches\" note the launch standard",
+  "detail": "David carried holiday week. He turned Ohio State's 2026 Impact Report around three hours after Adam asked on 12/28. On 12/29 he had the Gators Hall of Fame forms live in an afternoon, and told Peyton and Adam up front that turning off Webflow's file login also makes Alumni Memories uploads openable by anyone with the link. That unprompted flag is exactly the care you want on every launch, and it hasn't come from you yet.",
+  "try": "At the first Build Team call back (1/8), thank David for the Hall of Fame flag by name. Then add one line to the launch checklist: \"What else does this change touch, and who needs to know?\" Ask him to write the first example from the Gators forms.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-28-6",
+  "week_of": "2026-12-28",
+  "category": "Process",
+  "title": "Ask for the client's part on day one",
+  "detail": "The OSU Impact Report was ready on 12/28 at 7:54 pm, but it still isn't live because Corey hasn't added one CNAME record. David re-dated it on 12/29 and 12/30, and Adam asked on 12/30, \"can we get this live today??\" Adam told David to learn from Josh how the 60th anniversary page was launched, but Josh left on 12/28. The full OSU staging site is due for client review on 1/11, so the same wait could happen again.",
+  "try": "Add a \"Client actions\" subtask to the website build template, created at kickoff, with the exact DNS records, who at the client owns them and the date they're needed. On 1/4, ask Adam to send Corey David's record directly, and have David write the 60.osurugby.com launch steps into that subtask so the next one doesn't depend on Josh.",
+  "source": ""
+ },
+ {
+  "id": "2026-12-28-7",
+  "week_of": "2026-12-28",
+  "category": "Meetings",
+  "title": "Restart standup with a break round and a backup",
+  "detail": "Standup went dark over the break. On 12/28 you, David and Jose all declined. David and Jose accepted 12/29 and 12/30, but nothing was recorded and no commitments were logged, which leaves one commitment on the board since 12/21. This builds on last week's idea to hand David the standup: it has to leave a trace, or the week of Run As One starts without a shared picture.",
+  "try": "Open the first standup back with one round of \"what landed over the break, and what's stuck\" before anyone gives new commitments. Then set a standing rule: whenever you're out, whoever runs standup records it in Wispr Flow or posts three lines in team chat the same day.",
+  "source": ""
  }
 ]
